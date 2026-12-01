@@ -1,6 +1,6 @@
 # AI & LLM Software Development Regulations - Japan & South Korea
 
-**Last Updated:** 2026-10-11
+**Last Updated:** 2026-12-01
 **Tags:** #ai-regulation #japan #south-korea #apac #software-development
 
 ---
@@ -8,7 +8,7 @@
 ## Japan
 
 ### Overview
-Japan has adopted a **light-touch, innovation-first approach** to AI governance. The **AI Promotion Act** (passed May 2025, in effect 4 Jun 2025) is a principles-based law that encourages AI development and cooperation but carries no penalties. The Cabinet adopted the first **AI Basic Plan** on 23 Dec 2025 and a revised plan on 14 Jul 2026 built around "responsible agile governance". The one binding change in 2026 is the **APPI amendment** (Act No. 56 of 2026, promulgated 17 Jul 2026), which adds a statistical-creation exception that eases third-party data provision for AI training and gives the Personal Information Protection Commission a new surcharge power.
+Japan has adopted a **light-touch, innovation-first approach** to AI governance. The **AI Promotion Act** (passed May 2025, in effect 4 Jun 2025) is a principles-based law that encourages AI development and cooperation but carries no penalties. The Cabinet adopted the first **AI Basic Plan** on 23 Dec 2025 and a revised plan on 14 Jul 2026 built around "responsible agile governance". The one binding change in 2026 is the **APPI amendment** (Act No. 56 of 2026, promulgated 17 Jul 2026), which adds a statistical-creation exception that eases third-party data provision for AI training and gives the Personal Information Protection Commission a new surcharge power. On 11 Nov 2026 the Cabinet Office published an outline for amending the AI Promotion Act to add corrective orders, penalties, incident reporting and duties for frontier developers, with a bill planned for the 2027 ordinary Diet session (secondary sources; proposed).
 
 ### AI Promotion Act (May 2025)
 - Approved by the Diet; in effect 4 Jun 2025
@@ -17,7 +17,12 @@ Japan has adopted a **light-touch, innovation-first approach** to AI governance.
 - Key principles include transparency, risk mitigation, and international cooperation
 - Creates a PM-chaired **AI Strategy Headquarters** and requires an AI Basic Plan
 - Empowers the government to investigate, issue warnings and guidance
-- **No penalties** - relies on reputational pressure, guidance, and cooperation duties
+- **No penalties** - relies on reputational pressure, guidance, and cooperation duties. This is still the law, but see the planned amendment below
+
+### Planned Amendment to the AI Promotion Act (outline, 11 Nov 2026)
+- Cabinet Office outline for a bill to the 2027 ordinary Diet session
+- Would add corrective orders, penalties for non-compliance, incident reporting and specific duties for frontier AI developers
+- Proposed only: no bill text, thresholds or penalty amounts yet. Rests on two secondary reports; the cao.go.jp outline was not retrieved (unverified)
 
 ### AI Basic Plan
 - First plan adopted by Cabinet 23 Dec 2025
@@ -48,10 +53,10 @@ Japan has adopted a **light-touch, innovation-first approach** to AI governance.
 - International collaboration through the International Network for Advanced AI Measurement, Evaluation and Science
 
 ### What This Means for Developers
-1. Japan is innovation-friendly - no heavy compliance burden yet, and none is scheduled
+1. Japan is innovation-friendly - no heavy compliance burden yet; a penalty-bearing amendment to the AI Promotion Act is planned for the 2027 Diet session
 2. Voluntary guidelines (v1.2) should be followed to build trust with Japanese enterprise clients
 3. APPI applies if you process personal data of Japanese individuals; the 2026 amendment will ease training-data sourcing but adds surcharges for violations
-4. Monitor the AI Basic Plan revisions for any shift toward mandatory rules for high-impact AI
+4. Monitor the AI Promotion Act amendment bill (2027) and AI Basic Plan revisions; frontier developers should expect incident reporting duties
 5. Japan's AI Safety Institute guides shape pre-deployment expectations for frontier models and agents
 
 ---
@@ -59,7 +64,7 @@ Japan has adopted a **light-touch, innovation-first approach** to AI governance.
 ## South Korea
 
 ### Overview
-South Korea passed the **AI Basic Act** (Framework Act on AI Development and Trust) in December 2024, the **first comprehensive national AI law in Asia-Pacific** and the second globally after the EU. The law and its Enforcement Decree (Presidential Decree No. 36053, signed 21 Jan 2026) have been **in force since 22 Jan 2026**. MSIT has deferred investigations and administrative fines for at least one year (to around January 2027), except in cases of serious harm. Four amendment bills were introduced between July and September 2026, and a PIPA amendment promulgated 8 Sep 2026 adds a personal-information use exception for AI development.
+South Korea passed the **AI Basic Act** (Framework Act on AI Development and Trust) in December 2024, the **first comprehensive national AI law in Asia-Pacific** and the second globally after the EU. The law and its Enforcement Decree (Presidential Decree No. 36053, signed 21 Jan 2026) have been **in force since 22 Jan 2026**. MSIT has deferred investigations and administrative fines for at least one year (to around January 2027), except in cases of serious harm. Four amendment bills were introduced between July and September 2026, and a PIPA amendment promulgated 8 Sep 2026 adds a personal-information use exception for AI development. A study group and the National AI Strategy Committee met on 25 Nov 2026 to discuss amendments and a longer grace period; no decision was reported, so the fine pause ends no earlier than 22 Jan 2027.
 
 ### AI Basic Act - Key Provisions
 
@@ -103,11 +108,11 @@ The AI Basic Act works alongside:
 
 ### Enforcement
 - Administrative fines up to **KRW 30 million** for failure to notify AI use, failure to appoint a domestic representative, or violating corrective orders
-- **Grace period:** MSIT will not run fact-finding investigations or impose fines for at least one year from 22 Jan 2026, except for serious harm
+- **Grace period:** MSIT will not run fact-finding investigations or impose fines for at least one year from 22 Jan 2026, except for serious harm. The pause therefore ends no earlier than **22 Jan 2027**. An extension was discussed at a 25 Nov 2026 meeting of a study group and the National AI Strategy Committee with no decision reported (secondary source; no MSIT notice found; the scope of the pause is disputed). Plan for fines from 22 Jan 2027 unless MSIT announces otherwise
 - Pending amendment bills (Jul-Sep 2026): labeling exemptions for editing tools and cultural products; human-rights and anti-discrimination duties; differentiated generative-AI disclosure; conversational-AI disclosure
 
 ### What This Means for Developers
-1. **The Act is in force** - obligations apply now, with fines deferred until around January 2027
+1. **The Act is in force** - obligations apply now, with fines deferred until at least 22 Jan 2027 (extension under study, undecided)
 2. High-impact AI in the listed domains faces strict requirements; run the two-step determination test
 3. **Foreign companies** over the revenue or user thresholds must appoint a local representative
 4. **User disclosure** is mandatory when AI generates content or makes decisions; deepfakes need explicit labels
@@ -137,7 +142,7 @@ Executive instruments (orders, decrees, cabinet decisions, ministry measures, gu
 | Comprehensive AI law | AI Promotion Act (principles-based) | AI Basic Act (binding, risk-based) |
 | Effective date | 4 Jun 2025 | 22 Jan 2026 (in force) |
 | Approach | Innovation-first, soft law | EU-style, risk-based |
-| Penalties | None (guidance, warnings) | Fines up to KRW 30M; one-year grace period |
+| Penalties | None today (guidance, warnings); orders and penalties proposed for a 2027 bill | Fines up to KRW 30M; grace period to at least 22 Jan 2027 |
 | High-risk classification | Not formalized | Yes - 11 listed domains plus 10^26 FLOPs high-performance tier |
 | AI Safety Institute | Yes | Yes (mandated by law) |
 | Local representative required | No | Yes (thresholds above) |

@@ -40,7 +40,7 @@
   <div class="legend-item"><div class="legend-swatch" style="background:#7F77DD"></div>Voluntary frameworks / strategy</div>
   <div class="legend-item"><div class="legend-swatch" style="background:#d5d5d5"></div>No AI-specific measures tracked</div>
 </div>
-<p class="note">Hover over countries for details. Includes coverage inherited via union membership (EU/EEA, AU) and territories.<br>Data as of October 2026. See individual regulation files in this folder for detailed coverage per jurisdiction.</p>
+<p class="note">Hover over countries for details. Includes coverage inherited via union membership (EU/EEA, AU) and territories.<br>Data as of December 1, 2026. See individual regulation files in this folder for detailed coverage per jurisdiction.</p>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" integrity="sha512-vc58qvvBdrDR4etbxMdlTt4GBQk1qjvyORR2nrsPsFPyrs+/u5c3+1Ct6upOgdZoIl7eq6k3a1UPDSNAQi/32A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js" integrity="sha512-4UKI/XKm3xrvJ6pZS5oTRvIQGIzZFoXR71rRBb1y2N+PbwAsKa5tPl2J6WvbEvwN3TxQCm8hMzsl/pO+82iRlg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
@@ -51,7 +51,7 @@ function add(cat, id, name, detail, via) {
 }
 
 // === ENACTED: EU AI Act (27 member states) ===
-const euDetail = 'EU AI Act - transparency and GPAI enforcement live Aug 2026; high-risk delayed to Dec 2027 / Aug 2028 (Digital Omnibus)';
+const euDetail = 'EU AI Act - transparency and GPAI enforcement live Aug 2026; marking grace period ends and two new Art. 5 prohibitions apply Dec 2, 2026; first harmonised standard EN 18286 cited Oct 2026; high-risk delayed to Dec 2027 / Aug 2028 (Digital Omnibus)';
 const euVia = 'EU member state';
 add('enacted','276','Germany','EU AI Act + KI-MIG implementing law (Jul 2026); Bundesnetzagentur as authority',euVia);
 add('enacted','250','France',euDetail,euVia);
@@ -93,13 +93,13 @@ add('enacted','254','French Guiana','EU AI Act applies - French overseas region,
 // === ENACTED: Non-EU countries with own AI laws ===
 add('enacted','410','South Korea','AI Basic Act in force Jan 22, 2026 - risk-based, high-impact AI; fines deferred to ~Jan 2027','');
 add('enacted','604','Peru','Law No. 31814 + regulation in force Jan 2026; first mandatory phase Sep 10, 2026','');
-add('enacted','704','Vietnam','Law on AI 134/2025/QH15 in force Mar 1, 2026 - first ASEAN AI law, 3 risk tiers','');
-add('active-sector','076','Brazil','PL 2338/2023 stalled in Chamber; ECA Digital child-safety law enforced from Nov 2026; CFM and CVM AI rules binding','');
+add('enacted','704','Vietnam','Law on AI 134/2025/QH15 in force Mar 1, 2026 - first ASEAN AI law, 3 risk tiers; Decree 142/2026 (May 1, 2026) adds risk dossiers, marking and 72-hour incident reports','');
+add('active-sector','076','Brazil','PL 2338/2023 stalled in Chamber; ECA Digital child-safety law sanctions since Nov 2026; CFM and CVM AI rules binding; AI-in-education guidelines Nov 2026','');
 
 // === ACTIVE-SECTOR: Countries with binding sector/state rules ===
-add('active-sector','840','United States','No federal law. Frontier-model laws CA (in force), NY and IL (Jan 2027); CO narrowed to notice regime (Jan 2027) and paused by litigation; TX TRAIGA; chatbot laws CA, WA, CT. Sep 29, 2026 order renames AI to \'Super Intelligence\' (SI) in federal documents; terminology only','');
+add('active-sector','840','United States','No federal law. Frontier-model laws CA (in force), NY and IL (Jan 2027); CO narrowed to notice regime (Jan 2027) and paused by litigation; TX TRAIGA; chatbot laws CA, WA, CT. EO 14434 (Sep 29, 2026) renames AI to \'Super Intelligence\' (SI) in federal documents; terminology only. NY chatbot-toy ban signed Nov 24, 2026. Congress changes hands Jan 3, 2027','');
 add('active-sector','156','China','Most actively enforced globally: GenAI measures, algorithm/LLM filing, content labeling (Sep 2025), Cybersecurity Law (Jan 2026), companion-AI measures (Jul 2026); AI law still research-only','');
-add('active-sector','826','United Kingdom','DUA Act in force; Ofcom OSA enforcement; CMA SMS designations; no AI Bill (none in May 2026 King\'s Speech)','');
+add('active-sector','826','United Kingdom','DUA Act in force; Ofcom OSA enforcement; CMA SMS designations; no AI Bill (none in May 2026 King\'s Speech); AI Cabinet Committee Nov 30, 2026; EU AI Act applies in part in Northern Ireland from Nov 10, 2026','');
 
 // === ACTIVE-SECTOR: US territories ===
 const usVia = 'US territory - federal executive orders and some state-equivalent laws apply';
@@ -113,12 +113,12 @@ add('active-sector','238','Falkland Islands','UK DUA Act provisions may extend; 
 add('proposed','124','Canada','AIDA died; AI for All strategy (Jun 2026) rules out AI act; Bill C-36 privacy and C-34 chatbot bills tabled Jun 2026; Ontario AI hiring disclosure in force','');
 add('active-sector','484','Mexico','General AI law stuck in committee (needs constitutional reform); May 2026 labor/copyright AI consent rules enacted; new LFPDPPP 2025, INAI abolished','');
 add('proposed','032','Argentina','Multiple AI bills; innovation-hub strategy with light regulation','');
-add('proposed','152','Chile','Bill 16821-19 in Senate; Executive rewriting it as an enabling law (sandboxes, ex-post sanctions) in 2026','');
+add('proposed','152','Chile','Bill 16821-19 in Senate; Executive rewriting it as an enabling law (sandboxes, ex-post sanctions) in 2026; data protection law delayed to Oct 15, 2027','');
 add('proposed','170','Colombia','PL 043/2025 and government bill PL 025-2026 (Jul 2026); CONPES 4144 AI policy','');
-add('proposed','392','Japan','AI Promotion Act (Jun 2025) principles-based, no penalties; AI Basic Plan revised Jul 2026; APPI amended Jul 2026','');
+add('proposed','392','Japan','AI Promotion Act (Jun 2025) principles-based, no penalties yet; amendment adding orders and penalties outlined Nov 2026 for a 2027 bill; AI Basic Plan revised Jul 2026; APPI amended Jul 2026','');
 add('active-sector','356','India','IT Amendment Rules 2026: synthetic content labelling + 3-hour takedown (Feb 2026); DPDP Rules phased to May 2027; no AI act','');
 add('proposed','566','Nigeria','Digital Economy Bill at third reading (Jul 2026), not yet assented; NDPA enforced; N-ATLAS multilingual LLM','');
-add('voluntary','818','Egypt','NCAI AI governance framework and GenAI guidelines (2026, voluntary); no AI bill in Parliament; PDPL enforcement Nov 2026','');
+add('voluntary','818','Egypt','NCAI AI governance framework and GenAI guidelines (2026, voluntary); no AI bill in Parliament; PDPL enforcement deadline Nov 1, 2026 passed','');
 add('proposed','504','Morocco','Digital X.0 Framework Law; AI agency proposal and draft AI law in preparation (unverified timing); Mistral AI Arabic/Amazigh','');
 add('proposed','231','Ethiopia','National AI Policy (June 2024); Ethiopian AI Institute; PDPP 2024 with AI decision rights','');
 
@@ -126,12 +126,12 @@ add('proposed','231','Ethiopia','National AI Policy (June 2024); Ethiopian AI In
 add('proposed','732','Western Sahara','Morocco-administered territory; Morocco Digital X.0 framework may extend','Territory administered by Morocco');
 
 // === VOLUNTARY: Asia-Pacific ===
-add('active-sector','036','Australia','Australian Standards for AI announced Jul 2026 (bill early 2027); Privacy Act ADM transparency Dec 10, 2026; eSafety chatbot codes in force Mar 2026','');
-add('voluntary','554','New Zealand','Light-touch; AI Strategy Jul 2025; IPP 3A in force May 2026; Biometrics Code binding','');
+add('active-sector','036','Australia','Australian Standards for AI announced Jul 2026 (bill early 2027), with frontier-AI obligations and a new regulator announced Nov 10, 2026; Digital Duty of Care passed Nov 2026; Privacy Act ADM transparency Dec 10, 2026; eSafety chatbot codes in force Mar 2026','');
+add('voluntary','554','New Zealand','Light-touch; AI Strategy Jul 2025; IPP 3A in force May 2026; Biometrics Code binding; Commerce Commission AI guidance Nov 2026; government formation pending after Nov 7, 2026 election','');
 add('voluntary','702','Singapore','AI Verify; Agentic AI framework (May 2026); Online Safety Commission live Jun 2026; PDPA applies','');
 add('proposed','764','Thailand','Revised Draft AI Act (ETDA) consulted Jul-Aug 2026; risk-based with extraterritorial reach','');
 add('proposed','360','Indonesia','Presidential Regulation on AI roadmap awaiting signature (Jul 2026); AI law to follow','');
-add('proposed','608','Philippines','House consolidated 26 bills into draft AI Development and Regulation Act (Jul 2026)','');
+add('proposed','608','Philippines','EO 131 (Nov 2026) sets a national AI governance framework and National AI Council; House draft AI Development and Regulation Act (Jul 2026) not passed','');
 add('proposed','458','Malaysia','AI Governance Bill consultation (Jul 2026): central AI authority, 3-tier risk; 13th Malaysia Plan','');
 
 // === VOLUNTARY: African countries with national AI strategies/frameworks ===

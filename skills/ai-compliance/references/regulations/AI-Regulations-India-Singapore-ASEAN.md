@@ -1,6 +1,6 @@
 # AI & LLM Software Development Regulations - India, Singapore & ASEAN
 
-**Last Updated:** 2026-10-11
+**Last Updated:** 2026-12-01
 **Tags:** #ai-regulation #india #singapore #asean #vietnam #software-development
 
 ---
@@ -90,6 +90,8 @@ Singapore is the **governance and standards leader** in Asia-Pacific. It has cho
 #### Model AI Governance Framework for Agentic AI (Jan 2026, updated 20 May 2026)
 - Safety and reliability components, multi-agent risk, platform versus application-developer roles, automation-bias monitoring, case studies
 - IMDA Starter Kit for Testing LLM-Based Applications (Jan 2026)
+- **IMDA Starter Kit for Testing Agentic Systems v1.0** and an **AI Tester Accreditation Programme** (14 Oct 2026); voluntary
+- **Advisory AD-2026-015 on personal AI agents** (CSA, GovTech and IMDA, 6 Nov 2026): security advice for agents that act with a user's credentials and data; advisory, not binding
 
 #### AI Verify (Testing Framework)
 - Voluntary certification and testing methodology; open-source AI Verify Foundation
@@ -118,6 +120,9 @@ Singapore is the **governance and standards leader** in Asia-Pacific. It has cho
 - Criminal Law (Miscellaneous Amendments) Act 2025 covers synthetic child abuse material
 - MinLaw guide for generative AI in the legal sector (6 Mar 2026)
 
+#### Competition and Consumer Commission of Singapore (CCS)
+- Findings on Singapore's AI market and guiding principles to safeguard competition and consumers (27 Nov 2026); guidance under existing competition and consumer law
+
 ### ASEAN Guide on AI Governance and Ethics
 - Expanded Guide (Jan 2025) covers generative AI
 - Seven principles: transparency, fairness, security, reliability, human-centricity, privacy, accountability
@@ -125,7 +130,7 @@ Singapore is the **governance and standards leader** in Asia-Pacific. It has cho
 
 ### What This Means for Developers
 1. **No omnibus AI law** - but PDPA applies, and statutory online-safety torts are live
-2. **AI Verify and the agentic framework** provide a credible governance path for agent-based products
+2. **AI Verify and the agentic framework** provide a credible governance path for agent-based products; the Oct 2026 agentic testing kit and the Nov 2026 personal-agent advisory are the current reference points
 3. **Financial services AI** is subject to MAS requirements (Veritas, FEAT; draft AI risk guidelines)
 4. **Election deepfakes and synthetic CSAM** are criminal offences
 5. **ASEAN-wide standards are emerging** - Singapore-aligned governance will ease regional expansion
@@ -138,7 +143,8 @@ Singapore is the **governance and standards leader** in Asia-Pacific. It has cho
 - **Law on Artificial Intelligence No. 134/2025/QH15** passed 10 Dec 2025, **in force 1 Mar 2026** (separate from the Digital Technology Industry Law 71/2025/QH15)
 - Three risk tiers; pre-deployment classification notice to the Ministry of Science and Technology portal; conformity assessment for high-risk systems
 - Machine-readable tagging of AI audio and visual output; labelling of content simulating real people or events
-- Administrative, civil and criminal liability; implementing decrees (portal, labelling format, penalties) were still pending as of March 2026 and later status is unverified
+- Administrative, civil and criminal liability; the first implementing decree has issued
+- **Decree 142/2026/ND-CP** (30 Apr 2026, effective 1 May 2026) implements the Law: risk classification dossiers, the national AI portal, marking of AI-generated content and **72-hour reporting of serious incidents**. This decree was missing from earlier versions of this file (law-firm summary; decree text not retrieved). A separate penalties decree was not found
 
 ### Thailand
 - Revised **Draft AI Act** (ETDA) released 2 Jul 2026; consultation closed 14 Aug 2026
@@ -150,6 +156,7 @@ Singapore is the **governance and standards leader** in Asia-Pacific. It has cho
 - Builds on the PDP Law and cybersecurity frameworks
 
 ### Philippines
+- **Executive Order No. 131 (November 2026):** establishes a national AI governance framework and a **National AI Council**. In force. Sources give the signing date as 12 or 14 Nov 2026 and the Official Gazette text was not retrieved. It binds the executive branch; private-sector obligations still depend on legislation
 - House ICT committee consolidated 26 bills into a draft "AI Development and Regulation Act" substitute (13 Jul 2026); not passed
 - Multiple deepfake bills under consideration
 
@@ -168,11 +175,11 @@ Singapore is the **governance and standards leader** in Asia-Pacific. It has cho
 |--------------|------------------|--------|-----------------|----------------------|
 | India | Rules notified under the IT Act and DPDP Act, MeitY advisories, AIGEG decisions | Prime Minister Narendra Modi; MeitY (Minister Ashwini Vaishnaw) | Gazette of India (egazette.gov.in), meity.gov.in | Lok Sabha term to Jun 2029 |
 | Singapore | IMDA frameworks, PDPC guidelines, MAS guidelines, Online Safety Commission codes | Prime Minister Lawrence Wong; IMDA, PDPC, MAS | imda.gov.sg, pdpc.gov.sg, mas.gov.sg | Parliament elected May 2025; election due by about Nov 2030 |
-| Vietnam | Government decrees implementing the Law on AI (portal, labelling, penalties) | Prime Minister Le Minh Hung (elected Apr 7, 2026); General Secretary To Lam | vanban.chinhphu.vn | 14th Party term to 2031 |
+| Vietnam | Government decrees implementing the Law on AI (Decree 142/2026/ND-CP in force May 1, 2026; penalties decree pending) | Prime Minister Le Minh Hung (elected Apr 7, 2026); General Secretary To Lam | vanban.chinhphu.vn | 14th Party term to 2031 |
 | Thailand | ETDA drafts, Cabinet approvals | Cabinet, ETDA | ratchakitcha.soc.go.th | Government term |
 | Malaysia | NAIO consultation papers, Cabinet decisions | National AI Office | ai.gov.my | Parliament term to 2027 |
 | Indonesia | Presidential Regulations (AI roadmap) | President Prabowo Subianto | jdih.setneg.go.id | Oct 2029 |
-| Philippines | House and Senate bills; DICT circulars | DICT | dict.gov.ph | Jun 2028 |
+| Philippines | Executive orders (EO 131, Nov 2026: AI governance framework, National AI Council); House and Senate bills; DICT circulars | President Ferdinand Marcos Jr.; DICT | officialgazette.gov.ph, dict.gov.ph | Jun 30, 2028 |
 
 Executive instruments (orders, decrees, cabinet decisions, ministry measures, guidelines) do not expire when the issuing leader leaves office; they stay in force until revoked or superseded. The mandate-end date is the point at which revocation risk rises and is the date to re-verify every instrument listed above.
 
@@ -190,7 +197,7 @@ Executive instruments (orders, decrees, cabinet decisions, ministry measures, gu
 | **Thailand** | Revised draft (Jul 2026) | Risk-based | ETDA Draft AI Act |
 | **Indonesia** | Presidential regulation pending signature | Soft-law, sector-specific | National AI Roadmap |
 | **Malaysia** | AI Governance Bill in consultation | Risk-based | NAIO consultation paper |
-| **Philippines** | Consolidated House bill in drafting | Comprehensive framework planned | AI Development and Regulation Act (draft) |
+| **Philippines** | EO 131 in force (Nov 2026); consolidated House bill in drafting | Executive framework now, statute planned | EO 131; AI Development and Regulation Act (draft) |
 
 ---
 
@@ -203,6 +210,9 @@ Executive instruments (orders, decrees, cabinet decisions, ministry measures, gu
 - [MDDI: Online Safety Commission start](https://www.mddi.gov.sg/newsroom/online-safety-commission-and-online-safety--relief-and-accountability--act-2025-to-start-on-29-june-2026/)
 - [MAS Veritas Toolkit](https://www.mas.gov.sg/)
 - [ASEAN Guide on AI Governance and Ethics](https://asean.org/)
+- [IMDA: new initiatives to strengthen AI safety and resilience (Oct 2026)](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/press-releases/2026/new-initiatives-to-strengthen-ai-safety-and-resilience)
+- [CSA advisory AD-2026-015 on personal AI agents](https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-015/)
+- [Philippines EO 131 (copy)](https://newsbytes.ph/wp-content/uploads/2026/11/20261112-EO-131-FRM-1.pdf)
 - [Allen & Gledhill on Vietnam's AI Law](https://www.allenandgledhill.com/vn/publication/articles/32667/s-new-law-on-artificial-intelligence-risk-based-regulatory-framework-in-force-1-march-2026)
 - [Baker McKenzie on Malaysia's AI Governance Bill](https://www.bakermckenzie.com/en/insight/publications/2026/07/malaysia-public-consultation-on-the-ai-governance-bill)
 - [India DPDPA 2023](https://www.meity.gov.in/)

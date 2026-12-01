@@ -1,6 +1,6 @@
 # AI & LLM Software Development Regulations - China
 
-**Last Updated:** 2026-10-11
+**Last Updated:** 2026-12-01
 **Tags:** #ai-regulation #china #generative-ai #algorithm-filing #software-development
 
 ---
@@ -68,6 +68,11 @@ Three national standards for generative AI security:
 - Pre-development ethics review with application, general, simplified, expert and emergency procedures; six ethical principles
 - Extends the December 2023 ethics review regime beyond biomedical research to AI generally
 
+### MIIT Notice on Preinstalled AI Agents (Nov 6, 2026)
+- Covers AI agents preinstalled on phones, tablets and wearables
+- Requires user consent before an agent acts across apps or reads on-screen content, and filing of upgrade plans with MIIT
+- A ministry notice: binding on device makers and the agent providers they bundle
+
 ### Interim Measures for Anthropomorphic AI Interactive Services (CAC Order No. 21, in force Jul 15, 2026)
 - Adopted 2 Feb 2026, published 10 Apr 2026; co-issued with NDRC, MIIT, MPS and SAMR
 - Covers companion, role-play and other human-like conversational AI
@@ -108,7 +113,7 @@ China actively enforces its AI regulations:
 | Instrument class | Issuer | Where published | Current mandate ends |
 |------------------|--------|-----------------|----------------------|
 | Measures, provisions and interim measures (binding) | Cyberspace Administration of China, often co-issued with MIIT, MPS, SAMR, NDRC | cac.gov.cn | State Council and NPC term to Mar 2028 (Xi Jinping; Premier Li Qiang) |
-| Ethics review measures, AI Plus implementation opinions, standards assignments | MIIT and co-issuing ministries; TC260 | miit.gov.cn, tc260.org.cn | Mar 2028 |
+| Ethics review measures, device and agent notices (Nov 6, 2026 preinstalled AI agents), AI Plus implementation opinions, standards assignments | MIIT and co-issuing ministries; TC260 | miit.gov.cn, tc260.org.cn | Mar 2028 |
 | Enforcement campaigns (Qinglang) | CAC and MPS | cac.gov.cn | Annual |
 | Five-Year Plan and State Council legislative plans | State Council, NPC Standing Committee | gov.cn, npc.gov.cn | 15th Plan 2026-2030 |
 
