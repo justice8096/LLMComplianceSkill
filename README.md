@@ -3,7 +3,7 @@
 ![Lint](https://github.com/justice8096/LLMComplianceSkill/actions/workflows/lint.yml/badge.svg)
 ![Release](https://img.shields.io/github/v/release/justice8096/LLMComplianceSkill)
 
-Open-source toolkit for gathering AI/LLM compliance evidence across 25 jurisdictions (regulatory data current as of 11 Oct 2026). Built as a [Claude Code](https://claude.ai/claude-code) skill; the regulatory knowledge half also runs in claude.ai and Cowork, the evidence pipeline needs Node.js.
+Open-source toolkit for gathering AI/LLM compliance evidence across 25 jurisdictions (regulatory data current as of 1 Dec 2026). Built as a [Claude Code](https://claude.ai/claude-code) skill; the regulatory knowledge half also runs in claude.ai and Cowork, the evidence pipeline needs Node.js.
 
 **[View the site](https://justice8096.github.io/LLMComplianceSkill/)** | **[Templates](#templates)** | **[Interactive Tools](#interactive-tools)** | **[Quick Start](#quick-start)**
 
@@ -17,7 +17,7 @@ When you build an AI-powered application, you need evidence that it complies wit
 - **21 interactive HTML tools** for compliance areas requiring human judgment
 - **An autofill script** that populates templates from a single config file
 - **4 automated evidence extractors** for git, package, CI/CD and SAST/DAST report analysis
-- **Regulation research** covering 25 jurisdictions with specific provisions and 50 dated deadlines, synced from [ai-regulatory-knowledge-base](https://github.com/justice8096/ai-regulatory-knowledge-base) via `node tools/sync-kb.js`
+- **Regulation research** covering 25 jurisdictions with specific provisions and 57 dated deadlines, synced from [ai-regulatory-knowledge-base](https://github.com/justice8096/ai-regulatory-knowledge-base) via `node tools/sync-kb.js`
 
 The output is designed to be **handed to your legal or compliance team** to help prove compliance.
 
@@ -169,8 +169,10 @@ These are the dates that matter most, earliest first.
 | **22 Jan 2026** | KR | AI Basic Act in force |
 | **5 Feb 2026** | UK | DUA Act — ADM reforms |
 | **2 Aug 2026** | EU | AI Act — Art. 50 transparency + penalties (high-risk delayed to Dec 2027 by Digital Omnibus) |
+| **2 Dec 2026** | EU | AI Act — marking grace period ends; two new Art. 5 prohibitions apply |
 | **10 Dec 2026** | AU | Privacy Act ADM obligations |
 | **1 Jan 2027** | US | CO SB 26-189, NY RAISE Act, IL SB 315, CA CCPA ADMT |
+| **22 Jan 2027** | KR | Earliest end of the AI Basic Act fine grace period |
 | **2 Dec 2027** | EU | AI Act — Annex III high-risk applicability |
 
 ## Using as a Claude Code Skill
@@ -194,7 +196,7 @@ See [`audits/contribution-analysis.md`](audits/contribution-analysis.md) for the
 
 ## Disclaimer
 
-This toolkit supports compliance evidence gathering. **It is not legal advice.** Always have completed templates reviewed by qualified legal counsel. Regulations may have changed since the last research update (11 Oct 2026).
+This toolkit supports compliance evidence gathering. **It is not legal advice.** Always have completed templates reviewed by qualified legal counsel. Regulations may have changed since the last research update (1 Dec 2026).
 
 ## License
 

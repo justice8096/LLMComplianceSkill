@@ -1,6 +1,6 @@
 # AI & LLM Software Development Regulations - United States
 
-**Last Updated:** 2026-10-11 (rev. 2: Super Intelligence executive order added)
+**Last Updated:** 2026-12-01
 **Tags:** #ai-regulation #united-states #state-laws #federal-policy #software-development
 
 ---
@@ -23,7 +23,7 @@ The United States has **no comprehensive federal AI law**. The regulatory landsc
 - "America's AI Action Plan" - roadmap for federal policy
 - Over 90 policy actions across three pillars: accelerating innovation, building infrastructure, international diplomacy
 - Not directly enforceable law but influences agency priorities and procurement
-- Directed a revision of the NIST AI RMF; no draft revision had been published as of October 2026
+- Directed a revision of the NIST AI RMF; no draft revision was found as of December 1, 2026
 
 ### Genesis Mission Executive Order (Nov 24, 2025)
 - DOE-led national AI platform for scientific research; infrastructure and data policy, not a compliance regime
@@ -31,7 +31,7 @@ The United States has **no comprehensive federal AI law**. The regulatory landsc
 ### Executive Order 14365 (Dec 11, 2025)
 - "Ensuring a National Policy Framework for Artificial Intelligence"
 - Aims to preempt state AI laws
-- **Implementation status as of October 2026:**
+- **Implementation status (last verified October 2026; no change found in the Dec 1, 2026 sweep):**
   - **AI Litigation Task Force** - announced by DOJ Jan 9, 2026. It has filed no standalone suit; DOJ instead joined xAI's challenge to Colorado's law (Apr 24, 2026)
   - **Commerce Department evaluation** of "onerous" state laws was due Mar 11, 2026; no public list had been released as of September 2026
   - **Federal funding restrictions** - no BEAD funds had been withheld as of July 2026; Commerce guidance slipped
@@ -45,13 +45,15 @@ The United States has **no comprehensive federal AI law**. The regulatory landsc
 - Directs federal prosecutors to pursue AI-enabled crime
 - Nothing binding on private companies; critical infrastructure operators are beneficiaries, not obligated parties. Federal Register Jun 5, 2026
 
-### Executive Order "Inaugurating the Era of Super Intelligence" (Sep 29, 2026)
+### Executive Order 14434 "Inaugurating the Era of Super Intelligence" (Sep 29, 2026)
 - Directs executive departments and agencies to use **"Super Intelligence" and "SI"** in place of "Artificial Intelligence" and "AI" in official correspondence, public communications, websites, reports, policy documents and other non-statutory documents, "to the maximum extent permitted by law" (Secs. 1, 2(a))
 - **Terminology only.** Sec. 3(a) defines SI as the technologies covered by the existing statutory definition of artificial intelligence in 15 U.S.C. 9401(3). Sec. 2(b) exempts previously issued regulations, Presidential actions, contracts, grants and historical documents. Sec. 4(c) creates no enforceable right. No statute, federal regulation, NIST publication, OMB memorandum or state law is changed
-- **Deadline:** within 60 days (about **Nov 28, 2026**) the Assistant to the President for Science and Technology must submit proposed legislative language on whether the SI definition should supersede the statutory one, conforming amendments to statutory references, and further executive action (Sec. 3(b))
+- **Deadline (passed):** within 60 days (about **Nov 28, 2026**) the Assistant to the President for Science and Technology had to submit proposed legislative language on whether the SI definition should supersede the statutory one, conforming amendments to statutory references, and further executive action (Sec. 3(b)). No public submission was found as of Dec 1, 2026; the outcome is unknown. Nothing here creates a developer obligation
+- **Nov 28, 2026 statement:** a presidential post said the SEC Chairman "will soon be making that term mandatory". No order, rule or SEC release was found; treat as a statement, not an instrument
+- **Super Intelligence Force:** announced Oct 4, 2026 with a 120-day risk report (about Jan 27, 2027 if counted from Sep 29; derived). Its creating instrument and start date rest on secondary reports and are not in EO 14434 (unverified)
 - A separate **White House Accord on Super Intelligence** was announced the same day: voluntary commitments by major US AI labs to internal controls and layered internal and external review. Signatories were not published; the House Speaker described the commitments as voluntary industry standards
 - **Practical effect for developers:** federal procurement language, agency guidance and RFPs will start saying "SI"; statutes (CA SB 53, NY RAISE, IL SB 315, TX TRAIGA, CO SB 26-189), the EU AI Act and your contracts keep saying "AI". Treat the terms as synonyms in federal-facing documents and keep statutory names in compliance evidence
-- Federal Register public inspection document 2026-20321
+- Published in the Federal Register Oct 2, 2026 as EO 14434 (FR Doc. 2026-20321)
 
 ### White House National Policy Framework for AI (Mar 20, 2026)
 - Non-binding legislative recommendations to Congress: preempt "unduly burdensome" state laws, limit state regulation of model development, limit developer liability for third-party misuse
@@ -63,7 +65,8 @@ The United States has **no comprehensive federal AI law**. The regulatory landsc
 - **TAKE IT DOWN Act (May 2025):** Platforms had to stand up notice-and-removal for non-consensual intimate imagery (including AI-generated) by **May 19, 2026**; FTC launched TakeItDown.ftc.gov and sent compliance letters to 15 platforms. In force.
 - **Great American AI Act (discussion draft, Jun 4, 2026):** Bipartisan House draft (Obernolte, Trahan) proposing a three-year preemption of state laws on model *development*, frontier-developer transparency, incident reporting to CAISI and licensed independent verification, with $1M per violation. Not introduced as a numbered bill; stalled.
 - **Other 2026 bills in committee:** TRUMP AMERICA AI Act (Blackburn), GUARDRAILS Act (H.R. 8031 / S. 4216), AI Foundation Model Transparency Act (H.R. 8094), AI Data Center Moratorium Act (S. 4214), AI Risk Evaluation Act (S. 2938). DEFIANCE Act passed the Senate Jan 13, 2026.
-- **No broad federal AI compliance law has been passed as of October 2026**
+- **No broad federal AI compliance law has been passed as of December 1, 2026**
+- **Congress after the Nov 3, 2026 midterms:** Democrats take control of the House and Senate when the 120th Congress convenes on Jan 3, 2027 (secondary tallies; seat counts differ between sources). Pending bills die with the 119th Congress and must be reintroduced; a statutory preemption of state AI laws becomes less likely, and the executive orders above are unaffected
 
 ### NIST AI Risk Management Framework (RMF)
 - Voluntary guidelines published 2023; AI RMF 1.0 remains current; Generative AI Profile (AI 600-1) unchanged
@@ -119,6 +122,7 @@ The United States has **no comprehensive federal AI law**. The regulatory landsc
 ### New York
 - **NYC Local Law 144:** Bias audits and disclosure for automated employment decision tools (in effect)
 - **RAISE Act (signed Dec 19, 2025; chapter amendment Mar 27, 2026; effective Jan 1, 2027):** Frontier models (>10^26 FLOPS) from large developers (>$500M revenue) must publish safety frameworks and transparency reports, report incidents within 72 hours and file quarterly internal-risk summaries; DFS oversight office; AG penalties $1M first / $3M subsequent
+- **S9408A (signed Nov 24, 2026):** bans AI chatbot toys for children up to age 12; effective 90 days after signing (about Feb 22, 2027, derived); five-year sunset; civil penalties up to $15,000 per day
 - **Awaiting the Governor (deadline Dec 31, 2026):** S 9051 (kids' chatbots, private right of action), A 6578 (training data transparency), S 6954 (provenance), A 9349 (surveillance pricing ban), A 11560 (data-center moratorium)
 
 ### Connecticut - SB 5 / Public Act 26-15 (signed Jun 2, 2026)
@@ -160,6 +164,12 @@ The United States has **no comprehensive federal AI law**. The regulatory landsc
 
 ---
 
+## State Enforcement
+
+- **California Attorney General v. OpenAI (filed Nov 16, 2026):** civil suit alleging inadequate safeguards and monitoring. It is the first state AG suit of this kind against a frontier developer and relies on existing consumer-protection law, not a new AI statute
+
+---
+
 ## Sector-Specific Federal Regulation
 
 Federal agencies continue applying existing authority to AI:
@@ -169,6 +179,7 @@ Federal agencies continue applying existing authority to AI:
 - **SEC/CFPB:** AI in financial services, lending, credit scoring
 - **HUD:** AI in housing decisions
 - **DOE/DOD:** AI in energy and defense applications
+- **Commerce (BIS):** rule of Nov 16, 2026 on remote access to advanced AI chips and servers (effective Nov 19, 2026 per secondary sources); a licence is needed for shipments to Brazil; comments open to Jan 18, 2027. It binds cloud and compute providers, not application developers
 
 ---
 
@@ -194,10 +205,14 @@ Federal agencies continue applying existing authority to AI:
 | May 19, 2026 | TAKE IT DOWN Act platform compliance (in force) |
 | Jun 2, 2026 | EO 14409 Promoting Advanced AI Innovation and Security (in force; agency deadlines Jul 2 and Aug 1, 2026) |
 | Aug 2, 2026 | CA SB 942 AI Transparency Act (in force; amended Sep 30, 2026) |
-| Sep 29, 2026 | Executive order: "Super Intelligence" / "SI" terminology for the executive branch (in force; no legal change) |
+| Sep 29, 2026 | EO 14434: "Super Intelligence" / "SI" terminology for the executive branch (in force; no legal change) |
 | Oct 1, 2026 | CT Public Act 26-15 phase 1 |
-| ~Nov 28, 2026 | APST proposed legislative language on an SI definition due to the President |
+| Nov 19, 2026 | BIS remote-access rule for advanced AI chips in effect (comments to Jan 18, 2027) |
+| ~Nov 28, 2026 | APST proposed legislative language on an SI definition was due to the President (passed; no public submission found) |
 | Jan 1, 2027 | CO SB 26-189; NY RAISE Act; IL SB 315; WA HB 2225; CT phase 2; CA CCPA ADMT rules; most California Sep 2026 signings |
+| Jan 3, 2027 | 120th Congress convenes |
+| ~Jan 27, 2027 | Super Intelligence Force 120-day risk report (derived; start date unverified) |
+| ~Feb 22, 2027 | NY S9408A chatbot-toy ban effective (derived: 90 days after Nov 24, 2026 signing) |
 | Oct 1, 2027 | CT employer AEDT notices |
 | Apr 1, 2028 | First CCPA risk-assessment submissions |
 
@@ -209,6 +224,10 @@ Federal agencies continue applying existing authority to AI:
 - [NCSL AI Legislation Database](https://www.ncsl.org/technology-and-communication/artificial-intelligence-2026-legislation)
 - [Colorado General Assembly](https://leg.colorado.gov/)
 - [Executive Order: Inaugurating the Era of Super Intelligence (Sep 29, 2026)](https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/)
+- [EO 14434 in the Federal Register (FR Doc. 2026-20321)](https://public-inspection.federalregister.gov/2026-20321.pdf)
+- [BIS remote-access rule announcement (Nov 16, 2026)](https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology)
+- [New York S9408A](https://www.nysenate.gov/legislation/bills/2025/S9408/amendment/A)
+- [California AG suit against OpenAI (Nov 16, 2026)](https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over)
 - [IAPP analysis of the SI order](https://iapp.org/news/a/ai-by-any-other-name-white-house-directs-federal-agencies-to-enter-the-era-of-super-intelligence)
 - [FTC proposed policy statement on AI accuracy (Jul 2026)](https://www.ftc.gov/legal-library/browse/federal-trade-commissions-proposed-policy-statement-concerning-suppression-accuracy-artificial)
 - [FTC TAKE IT DOWN Act enforcement](https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act)
@@ -225,8 +244,9 @@ Federal agencies continue applying existing authority to AI:
 | OMB memoranda (M-25-21, M-25-22 and successors) | Office of Management and Budget | whitehouse.gov/omb | Jan 20, 2029 |
 | NIST publications (AI RMF, AI 600-1, CAISI guidance) | NIST / CAISI | nist.gov | Not tied to a term; revision directed by the Jul 2025 AI Action Plan |
 | FTC policy statements, CISA Binding Operational Directives | FTC, CISA | ftc.gov, cisa.gov | Commissioners' staggered terms; CISA under DHS |
+| Export Administration Regulations rules (AI chips, remote access) | Commerce / Bureau of Industry and Security | Federal Register, bis.gov | Jan 20, 2029 |
 
-AI-related executive orders in force as of Oct 2026: EO 14179 (Jan 20, 2025), EO 14365 (Dec 11, 2025), Genesis Mission (Nov 24, 2025), EO 14409 (Jun 2, 2026), Inaugurating the Era of Super Intelligence (Sep 29, 2026).
+AI-related executive orders in force as of Dec 1, 2026: EO 14179 (Jan 20, 2025), EO 14365 (Dec 11, 2025), Genesis Mission (Nov 24, 2025), EO 14409 (Jun 2, 2026), EO 14434 Inaugurating the Era of Super Intelligence (Sep 29, 2026). The President's term is unchanged by the midterms; the nearest trigger is the 120th Congress convening on Jan 3, 2027.
 
 Executive instruments (orders, decrees, cabinet decisions, ministry measures, guidelines) do not expire when the issuing leader leaves office; they stay in force until revoked or superseded. The mandate-end date is the point at which revocation risk rises and is the date to re-verify every instrument listed above.
 

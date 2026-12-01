@@ -4,8 +4,8 @@ description: Use when someone asks which AI laws apply to an AI or LLM product, 
 ---
 # AI Compliance Evidence Collection Skill
 
-> **Data current as of 11 Oct 2026.** Regulation files, deadlines and jurisdiction matrix were
-> synced from ai-regulatory-knowledge-base v1.2.0. Verify any deadline after that date.
+> **Data current as of 1 Dec 2026.** Regulation files, deadlines and jurisdiction matrix were
+> synced from ai-regulatory-knowledge-base v1.3.0. Verify any deadline after that date.
 
 Identify applicable AI regulations for a given project, collect compliance evidence
 across 25 jurisdictions, populate 24 evidence templates from a config file, and
@@ -237,7 +237,7 @@ Read these data files for jurisdiction and deadline lookups instead of relying o
 | File | Contents |
 |------|----------|
 | `references/data/jurisdiction-matrix.json` (copy of `tools/data/`) | Which templates each of the 25 jurisdictions requires |
-| `references/data/deadline-data.json` (copy of `tools/data/`) | 50 compliance deadlines with exact dates (2023-2028) |
+| `references/data/deadline-data.json` (copy of `tools/data/`) | 57 compliance deadlines with exact dates (2023-2028) |
 | `tools/data/llm-registry.json` | Index for the 64-model LLM registry (chunked across 6 files) |
 | `tools/data/llm-registry-*.json` | Per-provider model registry chunks (Meta, Mistral, Google/Microsoft, China, API-only, other open) |
 
@@ -251,37 +251,39 @@ Read these data files for jurisdiction and deadline lookups instead of relying o
 - When multiple jurisdictions apply, prioritize by enforcement risk.
 - Cite specific laws, articles, and provisions — do not generalize.
 - Include a disclaimer that this is research output, not legal advice.
-- If a regulation's status may have changed since October 2026, note that caveat.
+- If a regulation's status may have changed since 1 December 2026, note that caveat.
 - Use the four-tier classification consistently: **Enacted** / **Active Sector** / **Proposed** / **Voluntary**.
 
 ---
 
 ## Jurisdiction Coverage
 
-> **Sources current as of 11 Oct 2026.** Verify status before using in any binding legal context.
+> **Sources current as of 1 Dec 2026.** Verify status before using in any binding legal context.
 
 | Authority | Version | Key dates |
 |-----------|---------|-----------|
-| EU AI Act | Regulation (EU) 2024/1689, amended by Regulation (EU) 2026/1744 (Digital Omnibus, in force 27 Jul 2026) | Prohibitions and AI literacy 2 Feb 2025; GPAI 2 Aug 2025; Art. 50 transparency and penalties 2 Aug 2026; Annex III high-risk 2 Dec 2027; Annex I 2 Aug 2028 |
+| EU AI Act | Regulation (EU) 2024/1689, amended by Regulation (EU) 2026/1744 (Digital Omnibus, in force 27 Jul 2026) | Prohibitions and AI literacy 2 Feb 2025; GPAI 2 Aug 2025; Art. 50 transparency and penalties 2 Aug 2026; marking grace period ends and two new Art. 5 prohibitions apply 2 Dec 2026; Annex III high-risk 2 Dec 2027; Annex I 2 Aug 2028 |
+| EU harmonised standards | EN 18286:2026 (quality management), cited by Implementing Decision (EU) 2026/2274 (OJ 14 Oct 2026) | Presumption of conformity with Art. 17; other standards not yet cited |
 | GDPR | Regulation (EU) 2016/679 | In force |
 | NIST AI RMF | 1.0 (2023-01) plus Generative AI Profile AI 600-1 (2024-07) | Voluntary |
 | ISO/IEC | 42001:2023, 42005:2025, 42006:2025, 23894:2023 | Voluntary |
 | EEOC AI guidance | 2023-05 | Guidance |
 | Colorado | SB 26-189 (signed 14 May 2026; replaces SB 24-205) | Effective 1 Jan 2027 |
 | US executive branch | EO 14409 "Promoting Advanced AI Innovation and Security" (2 Jun 2026) | Federal cyber directives; voluntary 30-day pre-release review for covered frontier models; nothing binding on private companies |
-| US executive branch | Executive order "Inaugurating the Era of Super Intelligence" (29 Sep 2026) | Terminology: agencies use "SI" for "AI"; defined by reference to 15 U.S.C. 9401(3); no statute or regulation changed; legislative language due about 28 Nov 2026 |
-| New York | RAISE Act | Effective 1 Jan 2027 |
+| US executive branch | EO 14434 "Inaugurating the Era of Super Intelligence" (29 Sep 2026) | Terminology: agencies use "SI" for "AI"; defined by reference to 15 U.S.C. 9401(3); no statute or regulation changed; the 28 Nov 2026 legislative-language deadline passed with no public submission found |
+| New York | RAISE Act; S9408A (chatbot toys, signed 24 Nov 2026) | 1 Jan 2027; about 22 Feb 2027 (derived) |
 | Illinois | HB 3773; SB 315 | 1 Jan 2026; 1 Jan 2027 |
 | Connecticut | Public Act 26-15 | Phased from 1 Oct 2026 |
 | Washington | HB 2225 | Effective 1 Jan 2027 |
 | Texas | TRAIGA (HB 149) | Effective 1 Jan 2026 |
 | New York City | Local Law 144 | Effective 2023-07 |
 | California | SB 53, AB 2013, SB 243; SB 942; CCPA ADMT regulations | 1 Jan 2026; 2 Aug 2026; 1 Jan 2027 |
-| South Korea | AI Basic Act | In force 22 Jan 2026 |
-| Vietnam | Law on AI 134/2025/QH15 | In force 1 Mar 2026 |
+| South Korea | AI Basic Act | In force 22 Jan 2026; fines no earlier than 22 Jan 2027 |
+| Vietnam | Law on AI 134/2025/QH15; Decree 142/2026/ND-CP | In force 1 Mar 2026; decree 1 May 2026 |
 | India | IT Amendment Rules 2026 | In force 20 Feb 2026 |
-| United Kingdom | Data (Use and Access) Act 2025 | ADM reforms 5 Feb 2026 |
-| Australia | Privacy Act ADM transparency | Commences 10 Dec 2026 |
+| United Kingdom | Data (Use and Access) Act 2025; EU AI Act in part in Northern Ireland | ADM reforms 5 Feb 2026; 10 Nov 2026 |
+| Australia | Privacy Act ADM transparency; Digital Duty of Care (passed 25 Nov 2026) | Commences 10 Dec 2026; duty 12 months after assent |
+| Philippines | Executive Order No. 131 (Nov 2026) | National AI governance framework and National AI Council; in force |
 
 Jurisdictions are grouped by how far their AI rules have got, from enacted law to voluntary guidance.
 
@@ -303,17 +305,23 @@ Dates are listed earliest first.
 | 2 Feb 2025 | EU AI Act — Prohibited practices + AI Literacy (Art. 4) enforceable |
 | 2 Aug 2025 | EU AI Act — GPAI model obligations enforceable |
 | 1 Jan 2026 | US-CA — SB 53 (safety) + AB 2013 (training data) effective |
-| 22 Jan 2026 | KR — AI Basic Act in force (fines deferred to about Jan 2027) |
+| 22 Jan 2026 | KR — AI Basic Act in force (fines deferred to at least 22 Jan 2027) |
 | 5 Feb 2026 | UK — DUA Act automated decision-making reforms |
 | 20 Feb 2026 | IN — IT Amendment Rules 2026 (synthetic content labelling) |
 | 1 Mar 2026 | VN — Law on AI in force |
 | 27 Jul 2026 | EU — Digital Omnibus on AI in force (high-risk dates moved) |
 | 2 Aug 2026 | EU AI Act — Art. 50 transparency, penalties, AI Office GPAI enforcement |
-| 29 Sep 2026 | US — Executive order renames AI to "Super Intelligence" (SI) in federal documents; terminology only |
-| 2 Dec 2026 | EU AI Act — machine-readable marking grace period ends |
+| 29 Sep 2026 | US — EO 14434 renames AI to "Super Intelligence" (SI) in federal documents; terminology only |
+| 14 Oct 2026 | EU — first AI Act harmonised standard cited (EN 18286:2026, quality management) |
+| 10 Nov 2026 | UK — EU AI Act applies in part in Northern Ireland |
+| 2 Dec 2026 | EU AI Act — machine-readable marking grace period ends; two new Art. 5 prohibitions apply |
 | 10 Dec 2026 | AU — Privacy Act automated decision-making obligations |
 | 1 Jan 2027 | US — CO SB 26-189, NY RAISE Act, IL SB 315, WA HB 2225, CA CCPA ADMT and SB 947 |
+| 15 Jan 2027 | EU — comment deadline on the draft Art. 27 FRIA template |
+| 22 Jan 2027 | KR — earliest end of the AI Basic Act fine grace period |
+| 22 Feb 2027 | US-NY — S9408A chatbot-toy ban effective (derived) |
 | 13 May 2027 | IN — DPDP Rules core obligations |
+| 15 Oct 2027 | CL — data protection law (Law 21.719) in force, as delayed |
 | 2 Dec 2027 | EU AI Act — Annex III high-risk applicability |
 | 2 Aug 2028 | EU AI Act — Annex I embedded high-risk applicability |
 
@@ -329,6 +337,6 @@ Dates are listed earliest first.
 
 ---
 
-**Knowledge base last updated**: 11 Oct 2026 (ai-regulatory-knowledge-base v1.2.0). Regulations change
+**Knowledge base last updated**: 1 Dec 2026 (ai-regulatory-knowledge-base v1.3.0). Regulations change
 frequently; verify the status of proposed frameworks and any deadline after that date before relying
 on them for compliance decisions. This is research output, not legal advice.

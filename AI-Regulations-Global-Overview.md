@@ -1,6 +1,6 @@
 # AI & LLM Software Development Regulations - Global Overview
 
-**Last Updated:** 2026-10-11
+**Last Updated:** 2026-12-01
 **Tags:** #ai-regulation #global #moc #software-development
 
 ---
@@ -12,14 +12,14 @@ This folder contains research on AI and LLM software development regulations acr
 | Region | File | Status | Key Takeaway |
 |--------|------|--------|-------------|
 | **European Union** | [[AI-Regulations-EU]] | Enacted (phased, amended) | EU AI Act; Digital Omnibus (Reg. 2026/1744) delayed high-risk rules to Dec 2027 / Aug 2028; transparency and penalties live since Aug 2026 |
-| **United Kingdom** | [[AI-Regulations-UK]] | Sector-specific + DUA Act | No AI Bill (none in the May 2026 King's Speech); DUA Act in force; Ofcom and CMA enforcing |
+| **United Kingdom** | [[AI-Regulations-UK]] | Sector-specific + DUA Act | No AI Bill (none in the May 2026 King's Speech; AI Cabinet Committee set up Nov 30, 2026); DUA Act in force; Ofcom and CMA enforcing |
 | **United States** | [[AI-Regulations-UnitedStates]] | Patchwork | No federal law; frontier-model laws in CA, NY, IL; Colorado narrowed and paused; preemption fight in court; Sep 2026 order renames AI to "SI" in federal documents (terminology only) |
 | **Canada** | [[AI-Regulations-Canada]] | In transition | AIDA dead; AI for All strategy (Jun 2026) rules out an AI act; Bill C-36 privacy and C-34 chatbot bills tabled |
 | **China** | [[AI-Regulations-China]] | Actively enforced | Binding GenAI, labeling and companion-AI rules; algorithm filing mandatory; comprehensive AI law still research-only |
-| **Japan & South Korea** | [[AI-Regulations-Japan-SouthKorea]] | Mixed | Japan: soft law plus 2026 APPI amendment; South Korea: AI Basic Act in force since Jan 22, 2026 |
-| **India, Singapore & ASEAN** | [[AI-Regulations-India-Singapore-ASEAN]] | Emerging | India mandates synthetic-content labels (Feb 2026); Vietnam AI law in force (Mar 2026); Thailand and Malaysia drafting |
-| **Australia** | [[AI-Regulations-Australia]] | Shifting to mandatory | Australian Standards for AI announced Jul 2026 (bill early 2027); ADM transparency Dec 10, 2026 |
-| **New Zealand** | [[AI-Regulations-NewZealand]] | No AI-specific law | Light-touch; IPP 3A (May 2026) and Biometrics Code are the binding changes |
+| **Japan & South Korea** | [[AI-Regulations-Japan-SouthKorea]] | Mixed | Japan: soft law plus 2026 APPI amendment, penalty-bearing AI Promotion Act amendment outlined Nov 2026 for a 2027 bill; South Korea: AI Basic Act in force since Jan 22, 2026 |
+| **India, Singapore & ASEAN** | [[AI-Regulations-India-Singapore-ASEAN]] | Emerging | India mandates synthetic-content labels (Feb 2026); Vietnam AI law in force (Mar 2026) with Decree 142/2026; Philippines EO 131 (Nov 2026); Thailand and Malaysia drafting |
+| **Australia** | [[AI-Regulations-Australia]] | Shifting to mandatory | Australian Standards for AI (bill early 2027) now to carry mandatory frontier-AI obligations and a new regulator (announced Nov 10, 2026); Digital Duty of Care passed Nov 2026; ADM transparency Dec 10, 2026 |
+| **New Zealand** | [[AI-Regulations-NewZealand]] | No AI-specific law | Light-touch; IPP 3A (May 2026) and Biometrics Code are the binding changes; government formation pending after the Nov 7, 2026 election |
 | **Mexico & Latin America** | [[AI-Regulations-Mexico-LatinAmerica]] | Mostly proposed | Peru's law operative (Sep 2026); Brazil enforces ECA Digital and sector rules; Chile rewriting its bill |
 | **Africa** | [[AI-Regulations-Africa]] | Strategies + data protection | No enacted AI law; Nigeria bill at third reading; Kenya AI Bill tabled; SA policy withdrawn |
 
@@ -47,16 +47,28 @@ Interactive map: [[AI-Regulations-World-Map.html]] (open in browser for hover to
 | **Aug 2, 2026** | EU | Article 50 transparency, penalty regime and AI Office GPAI enforcement apply |
 | **Sep 10, 2026** | Peru | First mandatory phase of Law 31814 regulation |
 | **Sep 29, 2026** | US | Executive order renames "AI" to "Super Intelligence" / "SI" in executive-branch documents; terminology only, no legal change; voluntary White House Accord on Super Intelligence |
+| **Oct 14, 2026** | EU | First AI Act harmonised standard cited in the Official Journal: EN 18286:2026 (quality management, Art. 17), Implementing Decision (EU) 2026/2274 |
 | **Nov 2026** | Brazil | ECA Digital sanctions begin (formal enforcement Jan 2027) |
-| **Nov 1, 2026** | Egypt | PDPL full enforcement deadline |
-| **~Nov 28, 2026** | US | Proposed legislative language on a federal "Super Intelligence" definition due to the President |
-| **Dec 2, 2026** | EU | Machine-readable marking grace period ends; new Art. 5 prohibition fully applies |
+| **Nov 1, 2026** | Egypt | PDPL full enforcement deadline (passed; no enforcement action found as of Dec 1, 2026) |
+| **Nov 10, 2026** | UK | EU AI Act applies in part in Northern Ireland (UK guidance of Nov 4, 2026) |
+| **Nov 10, 2026** | Australia | Mandatory safety and security obligations for frontier AI companies and a new AI safety regulator announced (proposed) |
+| **Nov 12-14, 2026** | Philippines | Executive Order No. 131: national AI governance framework and National AI Council (signing date varies by source) |
+| **Nov 19, 2026** | US | BIS rule on remote access to advanced AI chips and servers in effect (comments to Jan 18, 2027) |
+| **Nov 23, 2026** | Chile | Law 21.855 delays the data protection law (Law 21.719) to Oct 15, 2027 |
+| **Nov 25, 2026** | Australia | Digital Duty of Care passed by Parliament; core duty commences 12 months after assent |
+| **~Nov 28, 2026** | US | Proposed legislative language on a federal "Super Intelligence" definition was due to the President (EO 14434); deadline passed, no public submission found as of Dec 1, 2026 |
+| **Dec 2, 2026** | EU | Machine-readable marking grace period ends; two new Art. 5 prohibitions (non-consensual intimate imagery, CSAM generators) fully apply |
 | **Dec 10, 2026** | Australia | Privacy Act ADM transparency obligations commence |
 | **Jan 1, 2027** | US | CO SB 26-189, NY RAISE Act, IL SB 315, WA HB 2225, CA CCPA ADMT rules, most Sep 2026 California signings |
+| **Jan 3, 2027** | US | 120th Congress convenes; Democrats control both chambers (secondary tallies) |
+| **Jan 15, 2027** | EU | Comment deadline on the draft Art. 27 fundamental rights impact assessment template |
+| **Jan 22, 2027** | South Korea | Earliest end of the AI Basic Act fine grace period; extension under study |
+| **~Feb 22, 2027** | US (NY) | S9408A ban on AI chatbot toys for children effective (derived: 90 days after Nov 24, 2026 signing) |
 | **Early 2027** | Australia | Australian Standards for AI bill expected |
 | **May 3-4, 2027** | UN | Second Global Dialogue on AI Governance, New York |
 | **May 13, 2027** | India | DPDP Rules core obligations commence |
 | **Aug 2, 2027** | EU | Legacy GPAI models must comply; sandboxes operational |
+| **Oct 15, 2027** | Chile | Data protection law (Law 21.719) in force, as delayed by Law 21.855 |
 | **Dec 2, 2027** | EU | Annex III high-risk obligations apply |
 | **Aug 2, 2028** | EU | Annex I embedded high-risk obligations apply |
 | **2028** | AU (Africa) | Continental AI Strategy Phase 2 begins |
@@ -89,17 +101,17 @@ Executive instruments (orders, decrees, cabinet decisions, ministry measures, gu
 
 | Jurisdiction | Executive | Mandate ends | Nearest trigger |
 |--------------|-----------|--------------|-----------------|
-| New Zealand | PM Christopher Luxon | Nov 7, 2026 election | Election |
-| Brazil | President Lula da Silva | Dec 31, 2026 | Runoff Oct 25, 2026; inauguration Jan 1, 2027 |
+| New Zealand | PM Christopher Luxon (caretaker) | Government formation pending (official result Nov 27, 2026) | Coalition talks; re-verify NZ instruments once a government forms |
 | Nigeria | President Bola Tinubu | May 29, 2027 | Election Jan 16, 2027 |
 | Kenya | President William Ruto | Aug 2027 | Election Aug 10, 2027 |
 | Japan | PM Sanae Takaichi | Feb 2030 (lower house); LDP presidency Sep 2027 | LDP leadership vote 2027 |
 | Argentina | President Javier Milei | Dec 10, 2027 | Election Oct 2027 |
 | China | President Xi Jinping; Premier Li Qiang | Mar 2028 (14th NPC) | 15th NPC Mar 2028 |
 | Australia | PM Anthony Albanese | May 20, 2028 | Election by May 2028 |
-| United States | President Donald Trump | Jan 20, 2029 | Midterms Nov 3, 2026 (Congress only) |
+| Philippines | President Ferdinand Marcos Jr. | Jun 30, 2028 | EO 131 (Nov 2026) |
+| United States | President Donald Trump | Jan 20, 2029 | 120th Congress convenes Jan 3, 2027 (Democratic control of both chambers, secondary tallies) |
 | India | PM Narendra Modi | Jun 2029 | Election 2029 |
-| United Kingdom | PM Andy Burnham (since Jul 20, 2026) | Aug 2029 | Election by Aug 2029 |
+| United Kingdom | PM Andy Burnham (since Jul 20, 2026); chairs new AI Cabinet Committee (Nov 30, 2026) | Aug 2029 | Election by Aug 2029 |
 | Canada | PM Mark Carney | Oct 2029 | Fixed election date |
 | South Africa | President Cyril Ramaphosa | 2029 | ANC presidency Dec 2027 |
 | European Union | Commission President Ursula von der Leyen | Oct 31, 2029 | Parliament election 2029 |
@@ -109,10 +121,13 @@ Executive instruments (orders, decrees, cabinet decisions, ministry measures, gu
 | Colombia | President Abelardo de la Espriella | Aug 7, 2030 | |
 | Mexico | President Claudia Sheinbaum | Sep 30, 2030 | |
 | Singapore | PM Lawrence Wong | About Nov 2030 | |
+| Brazil | President Lula da Silva (re-elected Oct 25, 2026 per secondary reports; TSE not checked) | Dec 31, 2030 | Inauguration Jan 1, 2027; same issuer |
 | Vietnam | General Secretary To Lam; PM Le Minh Hung | 2031 | |
 | Peru | President Keiko Fujimori | Jul 28, 2031 | |
 
 Leadership changes in 2026 that this knowledge base now reflects: United Kingdom (Burnham), Vietnam (PM Le Minh Hung), Chile (Kast), Peru (K. Fujimori), Colombia (De la Espriella), Japan (snap election Feb 8, 2026, Takaichi retained).
+
+Elections in the Oct 11 to Dec 1, 2026 window: New Zealand voted on Nov 7; the official count of Nov 27 gave National 40, Labour 36, Green 17, ACT 13, NZ First 12, Opportunity 7 and Te Pati Maori 5 of 130 seats, leaving the outgoing coalition on 65, one short of a majority, with Luxon as caretaker. Brazil's Oct 25 runoff returned Lula (secondary reports). The US midterms of Nov 3 gave Democrats both chambers from Jan 3, 2027 (seat counts differ between secondary sources; the presidency and existing executive orders are unaffected). Nigeria's presidential election is confirmed for Jan 16, 2027.
 
 ---
 
@@ -156,7 +171,7 @@ China remains the most actively enforced AI environment, with mandatory algorith
 The UK (Mar 2026) and Australia (Jul 2026) rejected TDM exceptions; Japan reaffirmed its Art. 30-4 exception and eased data provision via the APPI amendment; US courts split (Bartz settlement, Thomson Reuters v. Ross). No jurisdiction has resolved output ownership.
 
 ### 8. Federal-State/Provincial Tension Is Real
-The US preemption fight moved from executive orders to litigation (xAI and DOJ v. Colorado) and a proposed FTC preemption theory, with no Congressional action. Canada's federal bills are the first to stake out ground since AIDA.
+The US preemption fight moved from executive orders to litigation (xAI and DOJ v. Colorado) and a proposed FTC preemption theory, with no Congressional action; control of Congress changes on Jan 3, 2027. Canada's federal bills are the first to stake out ground since AIDA.
 
 ### 9. Data Protection Laws Are the Global AI Backstop
 Across Africa, ASEAN, Latin America and the Pacific, data protection statutes (DPDP, POPIA, LGPD, IPP 3A) carry the enforceable AI obligations long before dedicated AI laws arrive.
@@ -170,14 +185,14 @@ Africa's multilingual AI push (N-ATLAS, Morocco's Arabic/Amazigh models), Canada
 
 1. **Classify your AI systems by risk level** - required in the EU (from Dec 2027), South Korea, Vietnam and Peru now; coming in Australia
 2. **Implement transparency/disclosure everywhere** - disclose AI use to end users, especially for decisions about people and for chatbots
-3. **Label AI-generated content** - binding in the EU, China, South Korea, India, Vietnam and California; make it machine-readable before Dec 2, 2026 for the EU
+3. **Label AI-generated content** - binding in the EU, China, South Korea, India, Vietnam and California; the EU machine-readable marking grace period for legacy systems ends Dec 2, 2026
 4. **Build audit trails** - training data, model decisions, impact assessments; Illinois will require third-party audits for frontier developers
 5. **Test for bias and discrimination** - algorithmic fairness is a regulatory priority globally
 6. **Respect copyright** - no TDM safe harbour in the UK or Australia; license where possible
 7. **Monitor the EU AI Act timeline** - transparency and GPAI enforcement are live; high-risk duties start Dec 2, 2027
 8. **Track US state laws** - frontier developers (CA, NY, IL), chatbots (CA, WA, CT), employment (CA, CT, IL), and Colorado's Jan 2027 notice regime
 9. **Register algorithms if serving China** - mandatory CAC filing, plus companion-AI filing thresholds
-10. **South Korea obligations apply now** - local representative, labelling, high-impact assessments; fines resume around Jan 2027
+10. **South Korea obligations apply now** - local representative, labelling, high-impact assessments; fines resume no earlier than Jan 22, 2027 (an extension is under study)
 11. **Prepare for privacy law integration** - Canada C-36, India DPDP (May 2027), Australia Tranche 2, New Zealand IPP 3A
 12. **Watch Nigeria and Kenya** - the first binding African AI laws are likely to come from one of them
 13. **Support multilingual AI** where you serve African or other non-English markets

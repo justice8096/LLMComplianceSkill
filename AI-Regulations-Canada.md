@@ -1,6 +1,6 @@
 # AI & LLM Software Development Regulations - Canada
 
-**Last Updated:** 2026-10-11
+**Last Updated:** 2026-12-01 (bimonthly sweep: no qualifying new instrument or leadership change found; content last verified 2026-10-11)
 **Tags:** #ai-regulation #canada #aida #pipeda #software-development
 
 ---
