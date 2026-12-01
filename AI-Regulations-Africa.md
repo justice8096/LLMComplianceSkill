@@ -1,13 +1,13 @@
 # AI & LLM Software Development Regulations - Africa
 
-**Last Updated:** 2026-10-11
+**Last Updated:** 2026-12-01
 **Tags:** #ai-regulation #africa #african-union #nigeria #south-africa #kenya #software-development
 
 ---
 
 ## Overview
 
-No African country has enacted standalone AI legislation as of October 2026, but the continent is experiencing rapid regulatory acceleration. By April 2026 the OECD counted 16 of 54 African countries with national AI strategies, the African Union adopted its Continental AI Strategy, and 49 countries endorsed the Kigali Declaration on AI. Nigeria's National Digital Economy and E-Governance Bill missed its March 2026 target and was still at third reading in July 2026. Kenya tabled an Artificial Intelligence Bill (No. 4 of 2026) in February 2026, the first stand-alone risk-based AI bill in East Africa. South Africa gazetted its draft National AI Policy in April 2026 and withdrew it weeks later. Until hard law arrives, **data protection statutes serve as the primary enforceable framework** governing AI across Africa.
+No African country has enacted standalone AI legislation as of December 1, 2026, but the continent is experiencing rapid regulatory acceleration. By April 2026 the OECD counted 16 of 54 African countries with national AI strategies, the African Union adopted its Continental AI Strategy, and 49 countries endorsed the Kigali Declaration on AI. Nigeria's National Digital Economy and E-Governance Bill missed its March 2026 target and was still at third reading in July 2026. Kenya tabled an Artificial Intelligence Bill (No. 4 of 2026) in February 2026, the first stand-alone risk-based AI bill in East Africa. South Africa gazetted its draft National AI Policy in April 2026 and withdrew it weeks later. Until hard law arrives, **data protection statutes serve as the primary enforceable framework** governing AI across Africa.
 
 ---
 
@@ -44,7 +44,7 @@ The African Union Executive Council endorsed the Continental AI Strategy on July
 
 ### Nigeria - Most Advanced Legislative Pipeline
 
-**Status:** Multiple AI bills before National Assembly; the Digital Economy Bill missed its March 2026 target and was re-amended at third reading in July 2026 (to align with the UN cybercrime convention); no assent found as of October 2026
+**Status:** Multiple AI bills before National Assembly; the Digital Economy Bill missed its March 2026 target and was re-amended at third reading in July 2026 (to align with the UN cybercrime convention); no assent found as of December 1, 2026. The presidential election is confirmed for 16 Jan 2027 and governorship elections for 6 Feb 2027 (Electoral Act 2026)
 
 #### Key Legislation
 - **Nigeria Data Protection Act (NDPA) 2023:** Section 37 grants right not to be subject to solely automated decisions; NDPC levied ₦766.2M fine on Multichoice and $220M penalty on Meta
@@ -61,7 +61,7 @@ The African Union Executive Council endorsed the Continental AI Strategy on July
 
 ### South Africa - Sector-Specific Multi-Regulator Model
 
-**Status:** Draft National AI Policy gazetted 10 Apr 2026 for 60-day comment, then **withdrawn on 27 Apr 2026** after fabricated citations were found in the text; Cabinet confirmed the withdrawal 5 Jun 2026. No new timeline.
+**Status:** Draft National AI Policy gazetted 10 Apr 2026 for 60-day comment, then **withdrawn on 27 Apr 2026** after fabricated citations were found in the text; Cabinet confirmed the withdrawal 5 Jun 2026. No new timeline. A Cabinet direction on an AI action plan (25 Nov 2026) was noted in the Dec 1, 2026 sweep without detail (unverified).
 
 #### AI Policy Framework (Draft, Oct 2024)
 Five pillars: capacity development, responsible governance, ethical/inclusive AI, cultural preservation, human-centered deployment
@@ -100,6 +100,7 @@ Five pillars: capacity development, responsible governance, ethical/inclusive AI
 
 #### Data Protection Act 2019
 - Automated decision-making protections enforced by Office of the Data Protection Commissioner
+- **ODPC Guidance Note on Artificial Intelligence (November 2026):** applies the Data Protection Act to AI, including human approval before an AI agent takes an action with legal effect on a person. Guidance from the regulator that enforces the Act
 - Suspended Worldcoin for 12 months (2023); fined digital lenders for unlawful data practices
 - First African country to begin EU adequacy dialogue (May 2024)
 
@@ -229,7 +230,8 @@ Across Africa, data protection laws provide the most immediately enforceable AI 
 
 | Date | Event |
 |------|-------|
-| **Nov 1, 2026** | Egypt PDPL full enforcement deadline |
+| **Nov 1, 2026** | Egypt PDPL full enforcement deadline (passed; compliance due under Decree 816 of 2025 per law-firm sources; no enforcement action found as of Dec 1, 2026) |
+| **Jan 16, 2027** | Nigeria presidential election (governorship Feb 6, 2027) |
 | **Late 2026** | Nigeria Digital Economy Bill assent possible (third reading July 2026) |
 | **2026/2027** | Kenya AI Bill Senate debate; South Africa AI Policy redraft (no date) |
 | **2027-2028** | Morocco Digital X.0 mandatory compliance rollout |
@@ -259,6 +261,7 @@ Across Africa, data protection laws provide the most immediately enforceable AI 
 - [Baker McKenzie: South Africa AI Policy](https://www.bakermckenzie.com/en/insight/publications/2026/02/south-african-ai-policy-moves-towards-approval)
 - [Brookings: Data Regulation and AI Governance in Africa](https://www.brookings.edu/articles/reforming-data-regulation-to-advance-ai-governance-in-africa/)
 
+- [Kenya ODPC Guidance Note on Artificial Intelligence](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf)
 - [Kenya Parliament: AI Bill No. 4 of 2026 digest](https://www.parliament.go.ke/sites/default/files/2026-04/Bill%20Digest%20-%20The%20Artificial%20Intelligence%20Bill,%20No.4%20of%202026.pdf)
 - [SAnews: Cabinet approves withdrawal of AI policy](https://www.sanews.gov.za/south-africa/cabinet-approves-withdrawal-ai-policy)
 - [Nigeria National Assembly bill page](https://nass.gov.ng/documents/bill/11219)

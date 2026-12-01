@@ -191,7 +191,7 @@
   {
     "date": "2026-09-29",
     "jurisdiction": "US",
-    "law": "Executive order: Super Intelligence (SI) terminology for executive-branch documents; no change to statutes or regulations",
+    "law": "EO 14434: Super Intelligence (SI) terminology for executive-branch documents; no change to statutes or regulations",
     "lawKey": "us.superIntelligenceOrder",
     "status": "in-force"
   },
@@ -203,30 +203,51 @@
     "status": "in-force"
   },
   {
+    "date": "2026-10-14",
+    "jurisdiction": "EU",
+    "law": "Implementing Decision (EU) 2026/2274 - EN 18286:2026 QMS harmonised standard cited (Art. 17 presumption)",
+    "lawKey": "eu.aiAct.en18286",
+    "status": "in-force"
+  },
+  {
     "date": "2026-11-01",
     "jurisdiction": "BR",
     "law": "ECA Digital (Lei 15.211/2025) sanctions begin; formal enforcement 2027-01",
     "lawKey": "br.ecaDigital",
-    "status": "upcoming"
+    "status": "in-force"
   },
   {
     "date": "2026-11-01",
     "jurisdiction": "EG",
     "law": "PDPL full enforcement",
     "lawKey": "eg.pdpl",
-    "status": "upcoming"
+    "status": "in-force"
   },
   {
-    "date": "2026-11-28",
+    "date": "2026-11-10",
+    "jurisdiction": "UK",
+    "law": "EU AI Act partial application in Northern Ireland (Windsor Framework guidance)",
+    "lawKey": "uk.niAiAct",
+    "status": "in-force"
+  },
+  {
+    "date": "2026-11-19",
     "jurisdiction": "US",
-    "law": "Proposed legislative language on a federal Super Intelligence definition due to the President (60 days from the Sep 29 order)",
-    "lawKey": "us.superIntelligenceOrder.legislativeLanguage",
-    "status": "upcoming"
+    "law": "BIS rule on remote access to advanced AI chips; comments to 2027-01-18",
+    "lawKey": "us.bisRemoteAccess",
+    "status": "in-force"
+  },
+  {
+    "date": "2026-11-23",
+    "jurisdiction": "CL",
+    "law": "Law 21.855 - Law 21.719 data protection commencement moved to 2027-10-15",
+    "lawKey": "cl.law21855",
+    "status": "in-force"
   },
   {
     "date": "2026-12-02",
     "jurisdiction": "EU",
-    "law": "AI Act - Art. 50(2) machine-readable marking grace period ends; new Art. 5 prohibition fully applies",
+    "law": "AI Act - Art. 50(2) machine-readable marking grace period ends; two new Art. 5 prohibitions (intimate imagery, CSAM) apply",
     "lawKey": "eu.aiAct.marking",
     "status": "upcoming"
   },
@@ -294,6 +315,13 @@
     "status": "upcoming"
   },
   {
+    "date": "2027-01-15",
+    "jurisdiction": "EU",
+    "law": "Art. 27 FRIA draft template - comment deadline",
+    "lawKey": "eu.aiAct.friaTemplate",
+    "status": "upcoming"
+  },
+  {
     "date": "2027-01-17",
     "jurisdiction": "JP",
     "law": "APPI amendment (Act No. 56 of 2026) - criminal penalties effective",
@@ -303,8 +331,22 @@
   {
     "date": "2027-01-22",
     "jurisdiction": "KR",
-    "law": "AI Basic Act - administrative fine grace period expected to end",
+    "law": "AI Basic Act - earliest end of fine grace period; extension under study (Nov 25 meeting)",
     "lawKey": "kr.aiBasicAct.fines",
+    "status": "upcoming"
+  },
+  {
+    "date": "2027-01-27",
+    "jurisdiction": "US",
+    "law": "Super Intelligence Force 120-day risk report (derived from Sep 29; start date unverified)",
+    "lawKey": "us.superIntelligenceForce.report",
+    "status": "upcoming"
+  },
+  {
+    "date": "2027-02-22",
+    "jurisdiction": "US-NY",
+    "law": "S9408A chatbot-toy ban effective (derived: 90 days after Nov 24 signing)",
+    "lawKey": "usNy.s9408a",
     "status": "upcoming"
   },
   {
@@ -326,6 +368,13 @@
     "jurisdiction": "US-CT",
     "law": "Public Act 26-15 phase 3 - employer AEDT notices",
     "lawKey": "usCt.pa2615.phase3",
+    "status": "upcoming"
+  },
+  {
+    "date": "2027-10-15",
+    "jurisdiction": "CL",
+    "law": "Law 21.719 data protection law in force (delayed by Law 21.855)",
+    "lawKey": "cl.law21719",
     "status": "upcoming"
   },
   {

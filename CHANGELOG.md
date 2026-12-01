@@ -15,6 +15,27 @@ All four drivers affect admissibility / persuasive weight of downstream artifact
 
 ## [Unreleased]
 
+## [1.7.0] - 2026-12-01
+
+Regulatory refresh from the bimonthly sweep (window 11 Oct to 1 Dec 2026), synced from ai-regulatory-knowledge-base v1.3.0. No tool, extractor or template code changed. **Addendum guidance:** review any artifact produced with 1.6.0 that (a) said no EU harmonised standard had been cited (EN 18286:2026 was cited on 14 Oct 2026), (b) counted one new EU Art. 5 prohibition instead of two, (c) listed the Brazil ECA Digital or Egypt PDPL dates as upcoming, (d) relied on the skill's jurisdiction quick reference for EU high-risk or Colorado dates, or (e) covers Australia, Japan, the Philippines, Vietnam, Chile or Northern Ireland. File an addendum where the conclusion changes.
+
+### Changed `[authority]`
+- Regulation files, world map and `docs/world-map.html` synced from ai-regulatory-knowledge-base v1.3.0 (see that repository's CHANGELOG for the per-jurisdiction list). `skills/ai-compliance/references/KB-SOURCE` records the source commit.
+- `deadline-data.json` goes from 50 to 57 entries. Added: EN 18286 citation (EU, 14 Oct 2026), EU AI Act in Northern Ireland (10 Nov 2026), BIS remote-access rule (US, 19 Nov 2026), Chile Law 21.855 (23 Nov 2026) and Law 21.719 (15 Oct 2027), EU FRIA template comments (15 Jan 2027), Super Intelligence Force report (27 Jan 2027, derived, unverified), NY S9408A (22 Feb 2027, derived). Brazil ECA Digital and Egypt PDPL move to in-force. The EU 2 Dec 2026 entry now says two prohibitions; the Korea 22 Jan 2027 entry says earliest end, extension under study.
+- Removed from `deadline-data.json`: the US 28 Nov 2026 legislative-language deadline. It has passed, no submission was found, and it never bound developers.
+- Not added: Australia's Digital Duty of Care. It passed on 25 Nov 2026, but the duty starts 12 months after an assent date that is not yet verified, so there is no date to track. It is described in the Australia file.
+- SKILL.md authority and key-deadline tables, README key deadlines and "data current" banners updated to 1 Dec 2026.
+
+### Fixed `[defect]`
+- `skills/ai-compliance/references/jurisdiction-quick-ref.md` still gave pre-2026 dates (EU Annex III on 2 Aug 2026, Colorado AI Act on 1 Feb 2026, EO 14110). It now matches the knowledge base copy.
+
+## [1.6.0] - 2026-10-12
+
+Directory-readiness release. No regulatory content changed. **The plugin is renamed to `ai-law-evidence`**: reinstall it as `ai-law-evidence@llm-compliance-skill`; commands now start with `/ai-law-evidence:`. **Addendum guidance:** evidence from 1.5.0 is unaffected; the extractors produce the same output with a narrower child-process environment.
+
+### Changed `[structural]` (breaking for existing installs)
+- The plugin is renamed from `ai-compliance` to `ai-law-evidence`: the Directory held the old name as too close to another listed plugin (NAME_CONFUSABLE). Install it again as `ai-law-evidence@llm-compliance-skill`; commands now start with `/ai-law-evidence:`. The `ai-compliance` skill keeps its name.
+
 ### Changed `[structural]`
 - The plugin root no longer has a `package.json` or `package-lock.json`. Claude Code runs `npm ci` when a plugin root holds that pair, and the Directory holds such a plugin for review (LOCKFILE_AUTO_INSTALL). The scripts moved into `tooling/package.json` beside the build tooling; run them from the repo root with `npm --prefix tooling run <script>`. Tests, the SBOM and the KB sync still run with plain `node`. CI and a test fail if a package manifest or lockfile reappears in the root.
 - Maintainer notes moved from `CLAUDE.md` to `CONTRIBUTING.md`. A plugin-root `CLAUDE.md` is not loaded for people who install the plugin, and the Directory flags it (ROOT_CLAUDE_MD).
