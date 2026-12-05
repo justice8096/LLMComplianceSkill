@@ -15,6 +15,16 @@ All four drivers affect admissibility / persuasive weight of downstream artifact
 
 ## [Unreleased]
 
+## [1.8.0] - 2026-12-05
+
+### Added `[structural]`
+- `directory-plugin/`: a version of the plugin with no scripts, for the Anthropic plugin directory. The directory refused the repository root on three grounds: script and web page files from a publisher that is not a Verified organization, manifest fields off its allowed list, and a test that writes a package manager config file. The new folder holds only Markdown, JSON, one text marker and the icon. It carries the ai-compliance skill, the 12 regulation files, both data files, the 24 templates and all five commands.
+- In that folder, `extract-evidence`, `autofill-templates` and `validate-evidence` are instructions that Claude follows by reading files and editing Markdown. Three guides state the rules of the scripts in prose: `evidence-extraction.md`, `template-filling.md` and `completeness-rules.md`. **Addendum guidance:** an artifact made with the directory edition was filled and checked by a model from written rules, not by the scripts. Its completeness figures are estimates. Say which edition produced an artifact when it is filed.
+- `tools/sync-directory-plugin.js` (with `--check`) generates the shared files of that folder from the root. `tests/directory-plugin.test.js` guards file types, manifest fields, drift and script references. `sync:directory` and `sync:directory:check` added to `tooling/package.json`.
+
+### Fixed `[defect]`
+- The plugin, marketplace and skill descriptions still said the data was current as of 2026-10-11. They now say 2026-12-01, matching the 1.7.0 data.
+
 ## [1.7.0] - 2026-12-01
 
 Regulatory refresh from the bimonthly sweep (window 11 Oct to 1 Dec 2026), synced from ai-regulatory-knowledge-base v1.3.0. No tool, extractor or template code changed. **Addendum guidance:** review any artifact produced with 1.6.0 that (a) said no EU harmonised standard had been cited (EN 18286:2026 was cited on 14 Oct 2026), (b) counted one new EU Art. 5 prohibition instead of two, (c) listed the Brazil ECA Digital or Egypt PDPL dates as upcoming, (d) relied on the skill's jurisdiction quick reference for EU high-risk or Colorado dates, or (e) covers Australia, Japan, the Philippines, Vietnam, Chile or Northern Ireland. File an addendum where the conclusion changes.

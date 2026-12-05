@@ -1,7 +1,7 @@
 {
   "metadata": {
     "name": "LLM Compliance",
-    "version": "1.7.0",
+    "version": "1.8.0",
     "description": "AI/LLM compliance evidence collection toolkit with 24 templates, 21 interactive assessment tools, automated evidence extraction, and multi-jurisdiction regulatory coverage",
     "author": "Justice",
     "license": "CC0-1.0",
@@ -23,7 +23,7 @@
     {
       "name": "ai-compliance",
       "displayName": "AI Compliance",
-      "description": "Use when someone asks which AI laws apply to an AI or LLM product, whether it is high-risk or prohibited, what disclosures, labels, registrations or deadlines a jurisdiction requires, or how two jurisdictions compare. Covers 25 jurisdictions with data current as of 2026-10-11, including the EU AI Act as amended by the Digital Omnibus, GDPR, US state laws (CA, NY, IL, CT, WA, CO, TX), the UK, Korea AI Basic Act, Vietnam, India, China and more, plus NIST AI RMF and ISO 42001. Research output, not legal advice.",
+      "description": "Use when someone asks which AI laws apply to an AI or LLM product, whether it is high-risk or prohibited, what disclosures, labels, registrations or deadlines a jurisdiction requires, or how two jurisdictions compare. Covers 25 jurisdictions with data current as of 2026-12-01, including the EU AI Act as amended by the Digital Omnibus, GDPR, US state laws (CA, NY, IL, CT, WA, CO, TX), the UK, Korea AI Basic Act, Vietnam, India, China and more, plus NIST AI RMF and ISO 42001. Research output, not legal advice.",
       "path": "skills/ai-compliance.md",
       "keywords": [
         "compliance",

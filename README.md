@@ -32,6 +32,8 @@ In Claude Code, add this repository as a plugin marketplace and install the plug
 
 To update later, run `/plugin marketplace update llm-compliance-skill`, then reinstall.
 
+**Directory edition.** The Anthropic plugin directory lists a version with no scripts, built from the [`directory-plugin/`](directory-plugin/) folder. It has the same regulation files, data and templates. Claude does the extraction, autofill and checking steps itself from written rules, so results are less exact than the scripts. Install from GitHub as shown above for the scripted pipeline, the browser tools and the 7 languages.
+
 To run the scripts or open the interactive tools without Claude Code, clone the repo over HTTPS:
 
 ```bash

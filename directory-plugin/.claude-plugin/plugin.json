@@ -1,0 +1,28 @@
+{
+  "name": "ai-law-evidence",
+  "version": "1.8.0",
+  "description": "Answer AI-regulation questions and classify risk for an AI or LLM product across 25 jurisdictions (EU AI Act as amended by the Digital Omnibus, US state laws incl. CA, NY, IL, CT, WA, CO, TX, UK, Korea, Vietnam, India, China, Canada, Australia, Brazil and more), with dated deadlines current as of 2026-12-01. It also guides Claude through collecting evidence and filling and checking 24 compliance evidence templates, with no scripts. Research output, not legal advice.",
+  "author": {
+    "name": "Justice"
+  },
+  "license": "CC0-1.0",
+  "homepage": "https://github.com/justice8096/LLMComplianceSkill",
+  "repository": "https://github.com/justice8096/LLMComplianceSkill",
+  "keywords": [
+    "ai-compliance",
+    "eu-ai-act",
+    "ai-regulation",
+    "compliance-evidence",
+    "risk-classification",
+    "gdpr",
+    "colorado-sb-26-189",
+    "raise-act",
+    "ai-basic-act",
+    "transparency",
+    "bias-testing",
+    "human-oversight",
+    "privacy-impact-assessment",
+    "incident-management",
+    "governance"
+  ]
+}

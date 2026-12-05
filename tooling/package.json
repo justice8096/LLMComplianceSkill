@@ -1,6 +1,6 @@
 {
   "name": "llm-compliance-skill",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "description": "AI/LLM compliance evidence collection toolkit",
   "author": "Justice",
   "license": "CC0-1.0",
@@ -22,6 +22,8 @@
     "sync:kb:check": "cd .. && node tools/sync-kb.js --check",
     "sbom": "cd .. && node tools/generate-sbom.js",
     "sbom:check": "cd .. && node tools/generate-sbom.js --check",
+    "sync:directory": "cd .. && node tools/sync-directory-plugin.js",
+    "sync:directory:check": "cd .. && node tools/sync-directory-plugin.js --check",
     "test": "cd .. && node --test tests/**/*.test.js",
     "test:watch": "cd .. && node --test --watch tests/**/*.test.js",
     "test:verbose": "cd .. && node --test --reporter=spec tests/**/*.test.js"

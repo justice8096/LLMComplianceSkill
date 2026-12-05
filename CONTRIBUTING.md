@@ -104,6 +104,14 @@ This is a Claude Code skill that helps gather AI and LLM compliance information 
 - Tests, the SBOM and the KB sync need no install: `node --test tests/**/*.test.js`, `node tools/generate-sbom.js --check`, `node tools/sync-kb.js`.
 - CI and `tests/doc-claims.test.js` fail if a `package.json` or a lockfile appears in the root. The runtime scripts under `tools/` use Node built-ins only.
 
+## Directory edition
+
+- `directory-plugin/` is the folder submitted to the Anthropic plugin directory. The directory takes only Markdown, text, JSON, YAML and image files from a publisher that is not a Verified organization, and only a short list of manifest fields. The repo root holds scripts, so the root cannot be submitted. Submit with the folder set to `directory-plugin`.
+- Generated from the root, never edited there: the manifest, icon, LICENSE, the whole `skills/ai-compliance/` folder, the blank templates and the example config. Run `node tools/sync-directory-plugin.js` after any change to those sources, including after `node tools/sync-kb.js`. `--check` reports drift without writing.
+- Written by hand in the folder: `README.md`, `commands/`, `skills/evidence-collection/SKILL.md` and the three guides beside it. They describe in prose what `extract-evidence.js`, `autofill.js` and `evidence-checker.js` do. When a rule changes in one of those scripts, change the matching guide.
+- `tests/directory-plugin.test.js` fails on a refused file type, a manifest field off the allowed list, drift from the root, or a hand-written file that names a script.
+- Nothing in that folder may name a script, a package manager config file or a shell command. The directory scanner reads prose as code.
+
 ## Obsidian Integration
 - Knowledge base exports go to `D:/SecondBrainData/SoftwarePractices/`
 - Templates export to `AI-Compliance-Templates/` subfolder
