@@ -15,6 +15,8 @@ All four drivers affect admissibility / persuasive weight of downstream artifact
 
 ## [Unreleased]
 
+## [1.8.0] - 2026-12-05
+
 ### Added `[structural]`
 - `directory-plugin/`: a version of the plugin with no scripts, for the Anthropic plugin directory. The directory refused the repository root on three grounds: script and web page files from a publisher that is not a Verified organization, manifest fields off its allowed list, and a test that writes a package manager config file. The new folder holds only Markdown, JSON, one text marker and the icon. It carries the ai-compliance skill, the 12 regulation files, both data files, the 24 templates and all five commands.
 - In that folder, `extract-evidence`, `autofill-templates` and `validate-evidence` are instructions that Claude follows by reading files and editing Markdown. Three guides state the rules of the scripts in prose: `evidence-extraction.md`, `template-filling.md` and `completeness-rules.md`. **Addendum guidance:** an artifact made with the directory edition was filled and checked by a model from written rules, not by the scripts. Its completeness figures are estimates. Say which edition produced an artifact when it is filed.
