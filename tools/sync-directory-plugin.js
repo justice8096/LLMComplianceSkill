@@ -14,7 +14,8 @@
  *   guides in skills/evidence-collection/references/.
  * Generated here from the repository root:
  *   the manifest, the icon, LICENSE, the ai-compliance skill, the regulation
- *   and data files, the blank templates and the example config.
+ *   and data files, the blank templates, the law-evidence matrix and the
+ *   example config.
  *
  * Usage: node tools/sync-directory-plugin.js [--check]
  *   --check  write nothing; exit 1 if directory-plugin/ is out of date.
@@ -179,6 +180,9 @@ function plan() {
   fs.readdirSync(path.join(ROOT, 'templates')).sort().forEach(function(f) {
     if (/^\d{2}-.+\.md$/.test(f)) copyText(ev + 'templates/' + f, 'templates/' + f);
   });
+  // The kit README's hand-off step packages the templates with this matrix,
+  // so it ships beside the README.
+  copyText(ev + 'templates/Law-Evidence-Matrix.md', 'Law-Evidence-Matrix.md');
   return files;
 }
 

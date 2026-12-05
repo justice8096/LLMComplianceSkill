@@ -1,6 +1,6 @@
 # AI Compliance Evidence Collection Kit
 
-> **Version:** 1.0 | **Last updated:** 2026-03-14
+> **Version:** 1.1 | **Last updated:** 2026-12-05
 > **Purpose:** Complete set of templates to gather compliance evidence for AI/LLM projects across global jurisdictions. Hand completed templates to a legal or compliance expert to help prove compliance.
 
 ---
@@ -65,6 +65,15 @@ This table lists each interactive tool, what it is for and its file name.
 |---|---------|---------|------|
 | 21 | **Jurisdiction Selector** | Input countries → output required templates + deadlines | `21-Jurisdiction-Selector.md` |
 | 22 | **Compliance Deadline Tracker** | All deadlines in calendar format with alerts | `22-Compliance-Deadline-Tracker.md` |
+
+### Supply Chain and Security Testing
+
+This table lists each template in this group, what it covers and its file name.
+
+| # | Template | Covers | File |
+|---|---------|--------|------|
+| 23 | **Supply Chain Risk** | EU (Art. 25, 55), NIST AI RMF, OWASP LLM Top 10, ISO/IEC 42001, UK, China, South Korea | `23-Supply-Chain-Risk.md` |
+| 24 | **SAST/DAST Scan Validation** | EU (Art. 15), UK, China, OWASP Top 10, OWASP LLM Top 10, NIST SP 800-53, CWE Top 25 | `24-SAST-DAST-Scan.md` |
 
 ---
 
