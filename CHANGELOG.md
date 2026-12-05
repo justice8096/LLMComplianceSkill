@@ -15,6 +15,10 @@ All four drivers affect admissibility / persuasive weight of downstream artifact
 
 ## [Unreleased]
 
+### Fixed `[defect]`
+- The evidence kit README (`templates/00-Evidence-Collection-Kit-README.md`, and its copy in `directory-plugin/`) indexed templates 01 to 22 only. It now lists 23 Supply Chain Risk and 24 SAST/DAST Scan Validation under a new Supply Chain and Security Testing group. **Addendum guidance:** an evidence package assembled from the kit index alone may have left out templates 23 and 24; check whether they apply.
+- The directory edition's kit README tells the reader to package the templates with `Law-Evidence-Matrix.md`, but `directory-plugin/` did not ship that file. `tools/sync-directory-plugin.js` now copies it beside the kit README, and a new test in `tests/directory-plugin.test.js` fails when the kit index leaves out a shipped template or names a file that does not ship.
+
 ## [1.8.0] - 2026-12-05
 
 ### Added `[structural]`

@@ -103,6 +103,19 @@ test('all 24 templates and the kit README ship in the evidence-collection skill'
   assert.equal(tpl.length, 25);
 });
 
+test('the kit README lists every template and names only files that ship beside it', function() {
+  var dir = 'skills/evidence-collection/references/templates/';
+  var readme = read(dir + '00-Evidence-Collection-Kit-README.md');
+  files.filter(function(rel) { return rel.indexOf(dir) === 0 && /\/\d{2}-.+\.md$/.test(rel); })
+    .map(function(rel) { return rel.slice(dir.length); })
+    .filter(function(f) { return f.indexOf('00-') !== 0; })
+    .forEach(function(f) { assert.ok(readme.indexOf('`' + f + '`') !== -1, 'kit index leaves out ' + f); });
+  var re = /`([A-Za-z0-9_.-]+\.md)`/g, m;
+  while ((m = re.exec(readme)) !== null) {
+    assert.ok(files.indexOf(dir + m[1]) !== -1, 'kit README names ' + m[1] + ', which does not ship beside it');
+  }
+});
+
 test('hand-written files are plain ASCII', function() {
   HAND_WRITTEN.forEach(function(rel) {
     assert.ok(/^[\x09\x0A\x20-\x7E]*$/.test(read(rel)), rel + ' has a non-ASCII character');
