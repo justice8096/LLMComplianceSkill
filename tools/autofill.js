@@ -97,7 +97,9 @@ function fillTableField(md, fieldName, value) {
   return md;
 }
 
-function fillCheckbox(md, itemText, checked) {
+// Ticks a "[ ] label" checkbox. Callers that omit `checked` mean "tick it";
+// pass false to leave the box alone.
+function fillCheckbox(md, itemText, checked = true) {
   if (!checked) return md;
   // Try both English and translated checkbox labels
   const labels = [itemText];
@@ -547,7 +549,8 @@ function fillTemplate(templatePath, config, matrix, deadlines) {
     const sr = sastEv.scanReport;
     if (sr.scanDate) md = fillTableField(md, 'Last assessment date', sr.scanDate);
     md = fillCheckbox(md, 'Vulnerability assessment completed');
-    if (sr.overallAssessment === 'PASS') md = fillCheckbox(md, 'Penetration testing completed');
+    // A passing SAST report is not a penetration test, so that box is left
+    // for a person to tick.
   }
 
   // Template 24: SAST/DAST Scan — from sast-dast-evidence extractor
@@ -780,4 +783,5 @@ function main() {
   }
 }
 
-main();
+if (require.main === module) main();
+else module.exports = { fillCheckbox };

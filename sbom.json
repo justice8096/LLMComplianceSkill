@@ -1,7 +1,7 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:5f7db647-be24-5cee-a94f-05c752f85e7e",
+  "serialNumber": "urn:uuid:5a3b2acf-ed2e-5836-934e-47030bac356d",
   "version": 1,
   "metadata": {
     "tools": {
@@ -15,9 +15,9 @@
     },
     "component": {
       "type": "application",
-      "bom-ref": "pkg:npm/llm-compliance-skill@1.8.0",
+      "bom-ref": "pkg:npm/llm-compliance-skill@1.8.1",
       "name": "llm-compliance-skill",
-      "version": "1.8.0",
+      "version": "1.8.1",
       "description": "AI/LLM compliance evidence collection toolkit",
       "licenses": [
         {
@@ -26,7 +26,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/llm-compliance-skill@1.8.0",
+      "purl": "pkg:npm/llm-compliance-skill@1.8.1",
       "externalReferences": [
         {
           "type": "vcs",
@@ -1531,7 +1531,7 @@
   ],
   "dependencies": [
     {
-      "ref": "pkg:npm/llm-compliance-skill@1.8.0",
+      "ref": "pkg:npm/llm-compliance-skill@1.8.1",
       "dependsOn": [
         "pkg:npm/d3@7.9.0",
         "pkg:npm/topojson@3.0.2",

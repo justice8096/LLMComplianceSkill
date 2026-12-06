@@ -15,9 +15,14 @@ All four drivers affect admissibility / persuasive weight of downstream artifact
 
 ## [Unreleased]
 
+## [1.8.1] - 2026-12-06
+
 ### Fixed `[defect]`
 - The evidence kit README (`templates/00-Evidence-Collection-Kit-README.md`, and its copy in `directory-plugin/`) indexed templates 01 to 22 only. It now lists 23 Supply Chain Risk and 24 SAST/DAST Scan Validation under a new Supply Chain and Security Testing group. **Addendum guidance:** an evidence package assembled from the kit index alone may have left out templates 23 and 24; check whether they apply.
 - The directory edition's kit README tells the reader to package the templates with `Law-Evidence-Matrix.md`, but `directory-plugin/` did not ship that file. `tools/sync-directory-plugin.js` now copies it beside the kit README, and a new test in `tests/directory-plugin.test.js` fails when the kit index leaves out a shipped template or names a file that does not ship.
+- `Law-Evidence-Matrix.md` had no rows for Connecticut Public Act 26-15 or Washington HB 2225, though the skill covers both. Both rows are added, with a note on what each mark means and a list of tracked United States laws that still have no row. The date line now says which section was revised. **Addendum guidance:** review any legal hand-off package that included the matrix for a system deployed in Connecticut or Washington.
+- `tools/autofill.js`: `fillCheckbox` did nothing unless a third argument was passed, and 26 of its 31 calls passed none. Checkboxes in templates 15 and 24 that should follow from scan evidence were never ticked. The argument now defaults to true. **Addendum guidance:** templates 15 and 24 filled by earlier versions may show unticked boxes for SAST, DAST, CWE inventory and test-suite items that the evidence supported.
+- `tools/autofill.js` no longer ticks "Penetration testing completed" from a passing SAST report. That call never took effect before; with the fix above it would have claimed a test that was not run.
 
 ## [1.8.0] - 2026-12-05
 

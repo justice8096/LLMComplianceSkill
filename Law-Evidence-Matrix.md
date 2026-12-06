@@ -1,6 +1,6 @@
 # Law-to-Evidence Matrix
 
-**Last Updated:** 2026-03-13
+**Last Updated:** 2026-12-06 (United States state table: Connecticut and Washington added). Other sections were last revised 2026-10-11.
 **Purpose:** Cross-reference every tracked law to the evidence types it requires. Use this to see at a glance which evidence satisfies which laws.
 
 ---
@@ -95,6 +95,12 @@
 | NYC Local Law 144 | In force | | | | | | | | ✅ | | | | | ✅ | | | | | | | ✅ |
 | TX RAIGA | In force | | | | | | | ✅ | | | | | | | | | | ✅ | | | |
 | UT GenAI Disclosure | In force | | | | | | | | ✅ | | | | | | | | | | | | |
+| CT Public Act 26-15 (SB 5) | Phased from Oct 2026 | | | | | | | | ✅ | ✅ | | | | | | | | | | ✅ | ✅ |
+| WA HB 2225 (companion chatbots) | Jan 2027 | | | | | | | | ✅ | | | | | | | | | | | | |
+
+**Notes on the two rows above.** Connecticut: DISC is the employer notice for automated employment decision tools (from Oct 1, 2027), LABEL is provenance for services with more than 1 million users, WB is the anti-retaliation rule for frontier developers, and SECT is employment. Washington: DISC is the repeated chatbot disclosure. Washington also requires self-harm protocols, which have no evidence code in this table; document them alongside the disclosure evidence.
+
+**Tracked but not yet mapped here.** The regulation file for the United States also covers California SB 243 (companion chatbots), the CCPA automated decision-making and risk-assessment regulations, the California laws signed in September 2026, and New York S9408A. They have no row in this table yet. Read `AI-Regulations-UnitedStates.md` for their requirements.
 
 ### United Kingdom
 
