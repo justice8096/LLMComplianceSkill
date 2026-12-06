@@ -209,7 +209,13 @@ function parseSastDastScan(content) {
       critical: 0, high: 0, medium: 0, low: 0, info: 0, total: 0
     },
     individualFindings: [],
-    dastFindings: null
+    // True only when the severity table gave a number for both Critical and
+    // High. The counts above default to 0, so a 0 alone is not evidence.
+    severityCountsParsed: false,
+    dastFindings: null,
+    // 'completed', 'not-applicable', 'pending' or 'placeholder'; null when
+    // there is no DAST section. Only the first two are evidence.
+    dastStatus: null
   };
 
   var dateMatch = content.match(/\*\*Scan Date:\*\*\s*(.+)/);
@@ -226,11 +232,14 @@ function parseSastDastScan(content) {
 
   // Parse severity summary table
   var summaryRows = parseMarkdownTable(content, /^\s*\|\s*Severity\s*\|/i);
-  for (var i = 0; i < summaryRows.length; i++) {
+  var countColumn = summaryRows.length ? severityCountColumn(Object.keys(summaryRows[0])) : null;
+  var parsedSeverities = {};
+  for (var i = 0; i < summaryRows.length && countColumn; i++) {
     var row = summaryRows[i];
     var severity = (row['Severity'] || '').replace(/\*+/g, '').trim().toLowerCase();
-    var countStr = row['This Audit'] || row['Count'] || '0';
-    var count = parseInt(countStr, 10) || 0;
+    var count = parseSeverityCount(row[countColumn]);
+    if (count === null) continue;
+    parsedSeverities[severity] = true;
 
     if (severity === 'critical') result.findings.critical = count;
     else if (severity === 'high') result.findings.high = count;
@@ -239,6 +248,7 @@ function parseSastDastScan(content) {
     else if (severity === 'info') result.findings.info = count;
     else if (severity === 'total') result.findings.total = count;
   }
+  result.severityCountsParsed = !!(parsedSeverities.critical && parsedSeverities.high);
 
   if (result.findings.total === 0) {
     result.findings.total = result.findings.critical + result.findings.high +
@@ -276,14 +286,77 @@ function parseSastDastScan(content) {
   var dastSection = content.match(/## DAST Findings\s*\n+([\s\S]*?)(?=\n## |\n---|\n$)/);
   if (dastSection) {
     var dastText = dastSection[1].trim();
-    if (/N\/A|no web-facing/i.test(dastText)) {
+    result.dastStatus = classifyDastText(dastText);
+    if (result.dastStatus === 'not-applicable') {
       result.dastFindings = 'N/A - no web-facing components';
-    } else {
+    } else if (dastText) {
       result.dastFindings = dastText;
     }
   }
 
   return result;
+}
+
+// The count column is "This Audit" (optionally followed by a commit, as in
+// "This Audit (c6afa61)") or "Count". Anything else is not read.
+function severityCountColumn(headers) {
+  for (var i = 0; i < headers.length; i++) {
+    if (/^this audit\b/i.test(headers[i])) return headers[i];
+  }
+  for (var j = 0; j < headers.length; j++) {
+    if (/^count$/i.test(headers[j])) return headers[j];
+  }
+  return null;
+}
+
+// A cell counts only if it is a plain number, bold allowed. A blank cell,
+// a dash or "TBD" returns null rather than 0.
+function parseSeverityCount(cell) {
+  var m = String(cell == null ? '' : cell).replace(/\*+/g, '').trim().match(/^(\d+)$/);
+  return m ? parseInt(m[1], 10) : null;
+}
+
+// Sorts a DAST section's text into one of four states. Only 'completed' and
+// 'not-applicable' are evidence that the DAST box may be ticked.
+function classifyDastText(text) {
+  var t = String(text || '').trim();
+  if (!t) return 'placeholder';
+
+  // Template markers and filler.
+  if (/\b(TBD|TODO|FIXME|placeholder|lorem ipsum)\b/i.test(t) ||
+      /\{\{[^}]*\}\}/.test(t) ||
+      /\[(?:[^\]\n]*\.\.\.|\s*(?:insert|add|describe|fill|enter|paste)\b)[^\]\n]*\]/i.test(t) ||
+      /<\s*(?:insert|add|describe|fill|enter|paste)\b[^>\n]*>/i.test(t)) {
+    return 'placeholder';
+  }
+
+  // Nothing left once the instruction line and empty table rows are removed.
+  var substantive = t.split('\n').filter(function (line) {
+    var l = line.trim();
+    if (!l) return false;
+    if (/^add one row per finding/i.test(l)) return false;
+    if (l.charAt(0) === '|') {
+      var cells = l.replace(/^\|/, '').replace(/\|$/, '').split('|').map(function (c) { return c.trim(); });
+      if (cells.every(function (c) { return c === '' || /^:?-+:?$/.test(c); })) return false;
+      if (/^\|\s*Finding\s*\|\s*Severity\s*\|/i.test(l)) return false;
+    }
+    return true;
+  });
+  if (substantive.length === 0) return 'placeholder';
+
+  // Deferred: the scan is still to come, even if the text also says N/A.
+  if (/\b(pending|not yet|to be (?:run|done|completed|performed|scheduled|determined|confirmed)|scheduled for|in progress|awaiting|deferred|will be (?:run|done|performed))\b/i.test(t)) {
+    return 'pending';
+  }
+
+  if (/\bN\/A\b|\bnot applicable\b|no web-facing/i.test(t)) return 'not-applicable';
+
+  // "Not run" with no N/A reason is not evidence either way.
+  if (/\b(not (?:been )?(?:run|performed|executed|conducted|done|completed)|did not run|skipped)\b/i.test(t)) {
+    return 'pending';
+  }
+
+  return 'completed';
 }
 
 // ---------------------------------------------------------------------------
