@@ -23,6 +23,10 @@ All four drivers affect admissibility / persuasive weight of downstream artifact
 - `Law-Evidence-Matrix.md` had no rows for Connecticut Public Act 26-15 or Washington HB 2225, though the skill covers both. Both rows are added, with a note on what each mark means and a list of tracked United States laws that still have no row. The date line now says which section was revised. **Addendum guidance:** review any legal hand-off package that included the matrix for a system deployed in Connecticut or Washington.
 - `tools/autofill.js`: `fillCheckbox` did nothing unless a third argument was passed, and 26 of its 31 calls passed none. Checkboxes in templates 15 and 24 that should follow from scan evidence were never ticked. The argument now defaults to true. **Addendum guidance:** templates 15 and 24 filled by earlier versions may show unticked boxes for SAST, DAST, CWE inventory and test-suite items that the evidence supported.
 - `tools/autofill.js` no longer ticks "Penetration testing completed" from a passing SAST report. That call never took effect before; with the fix above it would have claimed a test that was not run.
+- `tools/sync-directory-plugin.js` followed links while it listed the folder, and its stale-file sweep deletes what it lists. A link committed inside `directory-plugin/` could have made it delete files elsewhere (audit finding LOW-07, CWE-59). It now stops with an error when it meets a link.
+- `tools/sync-directory-plugin.js` no longer accepts `.ico` in the directory folder. The plugin directory holds that type for review.
+- README: the AI attribution section now names Fable 5.2 and gives the figure for 6 Dec 2026.
+- `.github/workflows/lint.yml`: the comment on the `actions/checkout` pin said v4. The pinned commit is v7.0.1.
 
 ## [1.8.0] - 2026-12-05
 

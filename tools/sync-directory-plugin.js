@@ -34,7 +34,7 @@ var CHECK = process.argv.indexOf('--check') !== -1;
 var REPO_URL = 'https://github.com/justice8096/LLMComplianceSkill';
 
 // File types the directory accepts from a publisher that is not Verified.
-var ALLOWED_EXT = ['.md', '.txt', '.json', '.yml', '.yaml', '.png', '.jpg', '.jpeg', '.gif', '.webp', '.ico'];
+var ALLOWED_EXT = ['.md', '.txt', '.json', '.yml', '.yaml', '.png', '.jpg', '.jpeg', '.gif', '.webp'];
 // Usual repository files that may keep a name with no accepted extension.
 var ALLOWED_NAMES = ['LICENSE', '.gitignore', '.gitattributes', '.gitkeep'];
 
@@ -198,7 +198,11 @@ function listFiles(dir, base, acc) {
   fs.readdirSync(dir).forEach(function(name) {
     var full = path.join(dir, name);
     var rel = base ? base + '/' + name : name;
-    if (fs.statSync(full).isDirectory()) listFiles(full, rel, acc);
+    // lstat does not follow links. A link here could point outside the
+    // folder, and the stale-file sweep deletes what it lists (CWE-59).
+    var st = fs.lstatSync(full);
+    if (st.isSymbolicLink()) throw new Error('link found in directory-plugin, remove it: ' + rel);
+    if (st.isDirectory()) listFiles(full, rel, acc);
     else acc.push(rel);
   });
   return acc;
@@ -252,6 +256,8 @@ function main() {
   }
 }
 
-if (require.main === module) main();
+if (require.main === module) {
+  try { main(); } catch (err) { fail(err.message); }
+}
 
-module.exports = { plan: plan, isAllowedFile: isAllowedFile, ALLOWED_EXT: ALLOWED_EXT, ALLOWED_NAMES: ALLOWED_NAMES };
+module.exports = { plan: plan, listFiles: listFiles, isAllowedFile: isAllowedFile, ALLOWED_EXT: ALLOWED_EXT, ALLOWED_NAMES: ALLOWED_NAMES };
