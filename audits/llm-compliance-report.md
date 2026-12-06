@@ -21,6 +21,8 @@
 
 **Status: GOOD.**
 
+**After the audit (commit 22b5b1a):** the README now names Fable 5.2 and gives the attribution figure for 6 Dec 2026. The scores above were set before that change and are not re-scored.
+
 **To raise the score**
 1. Add Fable 5.2 to the README model list and refresh the attribution figure.
 2. Refresh the LLM registry (SC-10).

@@ -42,10 +42,12 @@ New:
   - SC-15 checkout pin comment says v4, pin is v7.0.1 | SC-16 1.6.0 and 1.7.0 never tagged
   - SC-17 tag v1.8.0 is unsigned
 
+Fixed after the audit (commit 22b5b1a, same branch; reports 1, 2 and 4 carry a note):
+  - LOW-07 link check added, with a test | INFO-17 .ico removed | SC-15 pin comment
+  - README model list and attribution figure
+
 Action Required: YES
   - Decide on the ascii rule: fix the 388 lines or waive with gate-check.json
-  - Fix LOW-07 (lstat, stop on a link)
-  - README: add Fable 5.2 to the model list; refresh the attribution figure (dated 12 Oct 2026)
   - Refresh the LLM registry (SC-10, lastUpdated 2026-03-15)
   - Independent break-it pass on git-sandbox.js
   - Tag 1.6.0 (b665215) and 1.7.0 (f6f7c41) if those versions should have provenance

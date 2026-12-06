@@ -10,6 +10,8 @@
 
 **Result: PASS. 0 critical, 0 high, 0 medium, 1 low, 5 info.**
 
+**After the audit (commit 22b5b1a):** LOW-07 and INFO-17 are fixed. The sync script now stops on a link, with a test, and `.ico` is off the allow-list. Open after the fix: 0 low, 4 info.
+
 | ID | Severity | CWE | Where | Finding | Fix |
 |----|----------|-----|-------|---------|-----|
 | LOW-07 | LOW | CWE-59 | `tools/sync-directory-plugin.js` (`listFiles`, stale sweep in `main`) | The stale-file sweep walks the owned folders with `statSync`, which follows links. A link to a folder, committed inside `directory-plugin/skills/ai-compliance`, would be walked. Files behind it that are not in the plan would be deleted. It needs a link in the repository and a maintainer running the sync. Found by reading the code. Not reproduced. | Use `lstatSync` and stop when a link is found. |

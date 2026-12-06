@@ -7,6 +7,8 @@
 
 **Result: PASS. 0 medium, 2 low, 3 info.**
 
+**After the audit (commit 22b5b1a):** SC-15 is fixed. The pin comment now says v7.0.1.
+
 | ID | Severity | Status | Evidence |
 |----|----------|--------|----------|
 | SC-06 | LOW | **PARTIAL, improved** | `skills/ai-compliance/references/KB-SOURCE` now exists and records `0cca4c4 2026-12-01`. CI still checks out the knowledge base at its default branch, not at that commit. |
