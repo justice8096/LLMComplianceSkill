@@ -1,39 +1,53 @@
 POST-COMMIT AUDIT SUMMARY
 ==========================
-Date:   2026-10-12
-Commit: fb24e28 (branch fix/extractor-hostile-repo-and-evidence, PR #23)
-        = main @ 304715e + 3 fix rounds (9cd7272 .. fb24e28)
-Project: LLMComplianceSkill v1.4.0 (+ Unreleased fixes)
-Audit Type: POST-FIX re-audit after three fix rounds. Pre-fix audit at 304715e was FAIL (HIGH-01)
-Auditor: Post-Commit Audit Skill (Claude Opus 5.5)
-Verification: rounds 1-2 independently re-audited (agent told to break the fixes); round 3
-              (git-sandbox redesign, commit-review fixes) self-verified by failing-first tests only
+Date:   2026-12-06
+Commit: 2e80015 (branch fix/v1.8.1-matrix-autofill, PR #43)
+        = main @ 81fe3d0 + the 1.8.1 fixes
+Project: LLMComplianceSkill v1.8.1 (plugin ai-law-evidence)
+Audit Type: Delta re-audit since fb24e28 (2026-10-12, v1.4.0 + fixes). 15 commits.
+Auditor: Claude Fable 5.2, following the post-commit-audit skill
+Verification: each changed script and workflow was read. Nothing was run against hostile
+              input. Not independently re-audited. Scores in reports 4 and 5 are judgments.
 
-Deterministic checks @ fb24e28:
-  npm test 237/237 pass (with pip-audit 2.10.1 on PATH) | npm run sbom:check OK
-  npm audit root 0, tooling/ 0 | no dependency changes in any fix round
+Deterministic checks @ 2e80015:
+  CI: syntax check, dependency audit, knowledge-base match, unit tests + SBOM check all pass
+  Local (Windows, Node 24): 258 tests, 255 pass, 2 skipped, 1 timeout (passes alone)
+  npm audit tooling/ 0 | open Dependabot alerts 0 | sbom:check OK | directory sync check OK
+  Action pins checked against release tags on GitHub: 3 of 3 match
 
-1. SAST/DAST Scan:        PASS -- 0 critical, 0 high, 0 medium, 0 low, 3 info (INFO-02 by design, INFO-10, INFO-15)
-2. Supply Chain Audit:    PASS -- 0 medium, 4 low (SC-06, SC-08, SC-10, SC-14), 2 info; SC-05/07 settings applied
-3. CWE Mapping:           PASS -- no HIGH/MEDIUM CWE open; 8 frameworks mapped
-4. LLM Compliance:        88/100 -- GOOD (1586ec7 85 -> 304715e 83 -> 3650b33 84 -> e368913 88)
-5. Contribution Analysis: ~25% Human / ~75% AI this cycle (cumulative ~30/70); grade A-
+1. SAST/DAST Scan:        PASS -- 0 critical, 0 high, 0 medium, 1 low (LOW-07), 5 info
+2. Supply Chain Audit:    PASS -- 0 medium, 2 low (SC-06 partial, SC-10 open), 3 info; SC-08, SC-14 closed
+3. CWE Mapping:           PASS -- no HIGH/MEDIUM CWE open; 4 findings mapped
+4. LLM Compliance:        88/100 -- GOOD (e368913 88 -> 2e80015 88)
+5. Contribution Analysis: ~20% Human / ~80% AI this cycle (cumulative ~30/70); grade A-
 
 Overall: PASS
 
-Fixed (each with a test that fails without the fix):
-  - HIGH-01   CWE-829  pip-audit installed scanned requirements -> pip-audit only sees a name==version file
-  - MEDIUM-01 CWE-427  bare 'git' -> shared absolute-path resolver
-  - MEDIUM-02 CWE-73   repo config include/UNC -> git never reads the repo config (git-sandbox.js)
-  - LOW-02..06, INFO-01..14 extractor/HTML items; credentials redacted from auditGaps
-  - Evidence correctness: signedCommits, topAiModifiedFiles, npm audit on Windows, auditsRun/auditGaps
-  - SBOM generated (hashes read from the HTML), tests + sbom:check in CI, provenance job, Dependabot config,
-    README AI disclosure, Node >=20, Llama 3.1/3.2 cutoffs
+Gate check (separate tool, see audits/gate-check-2026-12-06.md): FAIL on the ascii rule.
+  388 lines with em-dashes or smart quotes in code and data, all older than this release.
+  Dyslexia: 181 notes. Dyscalculia: 148 notes. Both are advice, not failures.
 
-Action Required: YES (process, not code):
-  - Merge the upstream ai-regulatory-knowledge-base world-map change (prepared, not pushed);
-    until then CI kb-sync-check fails and a sync would revert the SRI fix (SC-14 / INFO-15)
-  - DONE: required checks on main (4 jobs) and Dependabot security updates enabled
-  - Independent break-it pass on git-sandbox.js before the next release
-  - Tag a release to exercise provenance (SC-08); refresh the LLM registry (SC-10)
-  - Users: re-run extractors for evidence made with v1.4.0 (CHANGELOG Unreleased, addendum guidance)
+Closed since 2026-10-12:
+  - SC-08   provenance job ran and passed on tag v1.8.0
+  - SC-14 / INFO-15   world-map fix merged upstream; knowledge-base match passes
+  - Whole-environment passing to child processes replaced by an allow-list (child-env.js)
+  - fillCheckbox default; "Penetration testing completed" no longer ticked from a SAST pass
+
+New:
+  - LOW-07  CWE-59  sync-directory-plugin.js stale sweep follows links (read, not reproduced)
+  - INFO-16 proxy credentials reach child tools (by design)
+  - INFO-17 .ico in the directory allow-list
+  - INFO-18 template 23 checkbox mappings cannot match; some would overstate evidence
+  - INFO-19 git-sandbox.js rewritten since the last audit; break-it pass still owed
+  - SC-15 checkout pin comment says v4, pin is v7.0.1 | SC-16 1.6.0 and 1.7.0 never tagged
+  - SC-17 tag v1.8.0 is unsigned
+
+Fixed after the audit (commit 22b5b1a, same branch; reports 1, 2 and 4 carry a note):
+  - LOW-07 link check added, with a test | INFO-17 .ico removed | SC-15 pin comment
+  - README model list and attribution figure
+
+Action Required: YES
+  - Decide on the ascii rule: fix the 388 lines or waive with gate-check.json
+  - Refresh the LLM registry (SC-10, lastUpdated 2026-03-15)
+  - Independent break-it pass on git-sandbox.js
+  - Tag 1.6.0 (b665215) and 1.7.0 (f6f7c41) if those versions should have provenance

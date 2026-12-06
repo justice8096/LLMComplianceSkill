@@ -108,7 +108,8 @@ Only when `sast-dast-evidence.scanReport.detected` is true.
 | 24 | Scan tool; Scan date; Files scanned; Overall assessment | from the report |
 | 24 | [x] SAST scan completed | |
 | 24 | [x] CWE inventory documented | when `cweMapping.detected` is true |
-| 24 | [x] No critical or high findings remain open | when both counts are 0 |
+| 24 | [x] DAST scan completed (or N/A documented) | when `dastStatus` is `completed` or `not-applicable` |
+| 24 | [x] No critical or high findings remain open | when `severityCountsParsed` is true and both counts are 0 |
 
 ## Fields from the user's assessment answers
 

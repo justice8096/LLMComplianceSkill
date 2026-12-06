@@ -15,9 +15,19 @@ All four drivers affect admissibility / persuasive weight of downstream artifact
 
 ## [Unreleased]
 
+## [1.8.1] - 2026-12-06
+
 ### Fixed `[defect]`
 - The evidence kit README (`templates/00-Evidence-Collection-Kit-README.md`, and its copy in `directory-plugin/`) indexed templates 01 to 22 only. It now lists 23 Supply Chain Risk and 24 SAST/DAST Scan Validation under a new Supply Chain and Security Testing group. **Addendum guidance:** an evidence package assembled from the kit index alone may have left out templates 23 and 24; check whether they apply.
 - The directory edition's kit README tells the reader to package the templates with `Law-Evidence-Matrix.md`, but `directory-plugin/` did not ship that file. `tools/sync-directory-plugin.js` now copies it beside the kit README, and a new test in `tests/directory-plugin.test.js` fails when the kit index leaves out a shipped template or names a file that does not ship.
+- `Law-Evidence-Matrix.md` had no rows for Connecticut Public Act 26-15 or Washington HB 2225, though the skill covers both. Both rows are added, with a note on what each mark means and a list of tracked United States laws that still have no row. The date line now says which section was revised. **Addendum guidance:** review any legal hand-off package that included the matrix for a system deployed in Connecticut or Washington.
+- `tools/autofill.js`: `fillCheckbox` did nothing unless a third argument was passed, and 26 of its 31 calls passed none. Checkboxes in templates 15 and 24 that should follow from scan evidence were never ticked. The argument now defaults to true. **Addendum guidance:** templates 15 and 24 filled by earlier versions may show unticked boxes for SAST, DAST, CWE inventory and test-suite items that the evidence supported.
+- `tools/autofill.js` no longer ticks "Penetration testing completed" from a passing SAST report. That call never took effect before; with the fix above it would have claimed a test that was not run.
+- Template 24 could tick two boxes without evidence once `fillCheckbox` started working (Codex review on #43). "No critical or high findings remain open" was ticked when the severity table was missing or blank, because the counts default to 0. "DAST scan completed (or N/A documented)" was ticked whenever the DAST section had any text, including "pending" or template filler. `tools/extractors/sast-dast-evidence.js` now records `severityCountsParsed` (true only when Critical and High each have a number) and `dastStatus` (`completed`, `not-applicable`, `pending` or `placeholder`), and `tools/autofill.js` ticks the boxes only on that evidence. Evidence files from earlier versions lack both fields and tick neither box. The extractor also reads a count column headed "This Audit (commit)", which it skipped before, so its counts for this repo's own report were all 0. The directory edition's extraction and filling guides state the same rules. **Addendum guidance:** none for released artifacts; the faulty ticks were introduced and fixed within this release.
+- `tools/sync-directory-plugin.js` followed links while it listed the folder, and its stale-file sweep deletes what it lists. A link committed inside `directory-plugin/` could have made it delete files elsewhere (audit finding LOW-07, CWE-59). It now stops with an error when it meets a link.
+- `tools/sync-directory-plugin.js` no longer accepts `.ico` in the directory folder. The plugin directory holds that type for review.
+- README: the AI attribution section now names Fable 5.2 and gives the figure for 6 Dec 2026.
+- `.github/workflows/lint.yml`: the comment on the `actions/checkout` pin said v4. The pinned commit is v7.0.1.
 
 ## [1.8.0] - 2026-12-05
 

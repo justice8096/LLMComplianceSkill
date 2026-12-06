@@ -1,6 +1,42 @@
 # SAST/DAST Security Scan Report
 ## LLMComplianceSkill — AI Compliance Evidence Collection Kit
 
+## Re-audit 2026-12-06 at 2e80015 (v1.8.1)
+
+**Auditor**: Claude Fable 5.2, following the post-commit-audit skill.
+**Scope**: the delta since fb24e28. That is 15 commits and 31 code and config files (+846 / -216 lines outside Markdown, the lockfile and the SBOM).
+**Method**: each changed script and workflow was read. Nothing was run against hostile input in this pass.
+**Not read**: the 24-line change to the three world-map HTML copies. It is the integrity-attribute fix described in the previous report.
+
+**Result: PASS. 0 critical, 0 high, 0 medium, 1 low, 5 info.**
+
+**After the audit (commit 22b5b1a):** LOW-07 and INFO-17 are fixed. The sync script now stops on a link, with a test, and `.ico` is off the allow-list. Open after the fix: 0 low, 4 info.
+
+| ID | Severity | CWE | Where | Finding | Fix |
+|----|----------|-----|-------|---------|-----|
+| LOW-07 | LOW | CWE-59 | `tools/sync-directory-plugin.js` (`listFiles`, stale sweep in `main`) | The stale-file sweep walks the owned folders with `statSync`, which follows links. A link to a folder, committed inside `directory-plugin/skills/ai-compliance`, would be walked. Files behind it that are not in the plan would be deleted. It needs a link in the repository and a maintainer running the sync. Found by reading the code. Not reproduced. | Use `lstatSync` and stop when a link is found. |
+| INFO-16 | INFO | CWE-522 | `tools/extractors/child-env.js` (`ALLOW`) | Proxy variables pass to child tools. A proxy address that holds a user name and password reaches npm, git and pip-audit. This is by design. | Say so in SECURITY.md. |
+| INFO-17 | INFO | none | `tools/sync-directory-plugin.js` (`ALLOWED_EXT`) | The allow-list accepts `.ico`. The plugin directory's published checklist holds `.ico` as a file it cannot inspect. No `.ico` ships today. | Remove `.ico` from the list. |
+| INFO-18 | INFO | none (evidence integrity) | `tools/autofill.js`, template 23 block | 17 `fillCheckbox` calls for template 23 cannot match, because that template lays its boxes out as table rows. Some of those mappings would overstate the evidence if switched on. One infers human review of AI code from SAST on pull requests. | Review each mapping before making the table rows fillable. |
+| INFO-19 | INFO | none | `tools/extractors/git-sandbox.js` | The link-walking check was rewritten after the last audit to follow Windows path rules. The diff was read and no fault was found. The independent break-it pass asked for on 2026-10-12 is still not done. | Run that pass before the next release that touches the extractors. |
+| INFO-02 | INFO | carried | evidence JSON | Personal data in evidence files. By design. | Handling note stands. |
+| INFO-10 | INFO | carried | Volta `npm-cli.js` layout | Not re-checked in this pass. | Unchanged. |
+
+**Closed since 2026-10-12**
+- INFO-15: the upstream knowledge base now carries the world-map fix. The CI job that compares the bundled files with the knowledge base passes. `KB-SOURCE` records commit 0cca4c4 (2026-12-01).
+
+**Fixed in this cycle**
+- Child processes no longer receive the whole environment. `git-evidence.js`, `package-evidence.js` and `sync-kb.js` use the allow-list in `child-env.js`.
+- `fillCheckbox` now ticks when its third argument is left out. Templates 15 and 24 were affected.
+- `autofill.js` no longer ticks "Penetration testing completed" from a passing SAST report.
+
+**Checks run**
+- `npm audit` in `tooling/`: 0 findings.
+- CI on 2e80015: syntax check, dependency audit, knowledge-base match, unit tests and SBOM check all pass.
+- Local run on Windows: 258 tests, 255 pass, 2 skipped. One test (`package-evidence ... npm audit runs when npm is installed`) timed out at 30 seconds in the full run and passed when its file ran alone.
+
+---
+
 **Report Date**: 2026-10-12
 **Auditor**: Post-Commit Audit Skill (Claude Opus 5.5) — independent re-audit
 **Commit**: c6afa61

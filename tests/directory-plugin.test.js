@@ -121,3 +121,26 @@ test('hand-written files are plain ASCII', function() {
     assert.ok(/^[\x09\x0A\x20-\x7E]*$/.test(read(rel)), rel + ' has a non-ASCII character');
   });
 });
+
+test('the stale-file sweep refuses a link instead of following it', () => {
+  const { listFiles } = require(path.join(ROOT, 'tools', 'sync-directory-plugin.js'));
+  const os = require('node:os');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'llmc-link-'));
+  const outside = fs.mkdtempSync(path.join(os.tmpdir(), 'llmc-outside-'));
+  fs.writeFileSync(path.join(outside, 'keep.md'), 'keep');
+  fs.mkdirSync(path.join(dir, 'owned'));
+  fs.writeFileSync(path.join(dir, 'owned', 'a.md'), 'a');
+  assert.deepStrictEqual(listFiles(path.join(dir, 'owned'), 'owned', []), ['owned/a.md']);
+  try {
+    fs.symlinkSync(outside, path.join(dir, 'owned', 'link'), 'junction');
+  } catch (e) {
+    return; // links cannot be made on this machine; nothing to test
+  }
+  assert.throws(() => listFiles(path.join(dir, 'owned'), 'owned', []), /link found/);
+  assert.ok(fs.existsSync(path.join(outside, 'keep.md')));
+});
+
+test('the directory allow-list has no .ico', () => {
+  const { ALLOWED_EXT } = require(path.join(ROOT, 'tools', 'sync-directory-plugin.js'));
+  assert.ok(!ALLOWED_EXT.includes('.ico'));
+});

@@ -55,7 +55,7 @@ Look for an existing scan report in the project. Typical places are an `audits` 
 
 | Object | Fields | How to find them |
 |--------|--------|------------------|
-| `scanReport` | `detected`, `scanner`, `scanDate`, `filesScanned`, `overallAssessment`, `findings`, `dastFindings` | Copy from the report. `findings` holds counts for `critical`, `high`, `medium` and `low`. |
+| `scanReport` | `detected`, `scanner`, `scanDate`, `filesScanned`, `overallAssessment`, `findings`, `severityCountsParsed`, `dastFindings`, `dastStatus` | Copy from the report. `findings` holds counts for `critical`, `high`, `medium` and `low`. Set `severityCountsParsed` to true only when the report's severity table gives a number for both Critical and High; a blank cell, a dash or a missing row is not 0. Set `dastStatus` to `completed` when the DAST section reports a finished scan, `not-applicable` when it says N/A or that there is nothing web-facing, `pending` when the scan is still to come or was not run without an N/A reason, and `placeholder` when the section is empty or still template text. |
 | `cweMapping` | `detected` | True when the report maps findings to CWE numbers. |
 | `testSuiteValidation` | `detected` | True when the report includes a test coverage matrix. |
 

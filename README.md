@@ -188,11 +188,11 @@ Add this as a skill to your Claude Code sessions when building AI-powered applic
 
 ## AI Attribution
 
-This project was built with [Claude](https://www.anthropic.com/claude) models from Anthropic. A human directed and reviewed the work. So far the models are Sonnet 4.6, Opus 4.7, Fable 5.1, Haiku 5.5 and Opus 5.5.
+This project was built with [Claude](https://www.anthropic.com/claude) models from Anthropic. A human directed and reviewed the work. So far the models are Sonnet 4.6, Opus 4.7, Fable 5.1, Haiku 5.5, Opus 5.5 and Fable 5.2.
 
 Each commit has a `Co-Authored-By` trailer. The trailer names the model that helped. AI-generated source files say `@ai-generated` in their first lines.
 
-As of 12 Oct 2026, 90% of commits in the last 365 days are AI-attributed (36 of 40). To get the current figure, run `node tools/extractors/git-evidence.js --repo .` and read `aiAttributionPercentage`.
+As of 6 Dec 2026, 86% of commits in the last 365 days are AI-attributed (42 of 49). To get the current figure, run `node tools/extractors/git-evidence.js --repo .` and read `aiAttributionPercentage`.
 
 See [`audits/contribution-analysis.md`](audits/contribution-analysis.md) for the full collaboration breakdown per component.
 

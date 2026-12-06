@@ -1,6 +1,28 @@
 # Contribution Analysis Report
 ## LLMComplianceSkill — AI Compliance Evidence Collection Kit
 
+## Delta 2026-12-06: fb24e28 to 2e80015 (v1.4.0 fixes to v1.8.1)
+
+**Auditor**: Claude Fable 5.2, following the post-commit-audit skill. The splits are estimates from the commit log and the session records. They are not measured.
+
+**Commits in the delta**: 15. Eleven carry the owner's account and Claude co-author trailers. Four are Dependabot updates.
+
+| Dimension | Justice / Claude | Basis |
+|-----------|------------------|-------|
+| Architecture & Design | 60 / 40 | Justice chose to keep the full plugin at the root, ship a script-free directory edition, rename the plugin, and rewrite the three pipeline commands as instructions. Claude proposed the generated-folder design and the drift test. |
+| Code Generation | 5 / 95 | `sync-directory-plugin.js`, `child-env.js`, the sandbox rewrite, the tests and the 1.8.1 fixes were written by Claude. |
+| Security Auditing | 15 / 85 | The plugin directory's scanner and Codex found issues. Claude ran the checks and this audit. Justice decided what to accept. |
+| Remediation | 10 / 90 | Claude wrote each fix. Justice reviewed and merged. |
+| Testing & Validation | 10 / 90 | Tests written by Claude. Justice ran the portal validation and reported the scan result. |
+| Documentation | 15 / 85 | CHANGELOG, README and the directory guides drafted by Claude under Justice's readability rules. |
+| Domain Knowledge | 50 / 50 | Justice set the regulatory scope, the sweep cadence and the executive-order rule. Claude researched and wrote the regulation updates. |
+
+**This cycle**: about 20% human, 80% AI. **Cumulative**: about 30 / 70, unchanged.
+
+**Quality grade: A-.** Each fix has a test. Review comments were closed within a day. Points held back: 1.6.0 and 1.7.0 were released without tags, PR #41 merged before its review comments were handled, and the audit set went eight weeks without a run.
+
+---
+
 **Report Date**: 2026-10-11
 **Project Duration**: 2026-03-29 (prior audit, 1586ec7) → 2026-10-11 (main @ 304715e)
 **Contributors**: Justice (Human); Claude, 5 model versions (AI Assistant): Sonnet 4.6, Opus 4.7, Fable 5.1, Haiku 5.5, Opus 5.5

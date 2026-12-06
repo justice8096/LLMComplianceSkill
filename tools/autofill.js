@@ -97,7 +97,9 @@ function fillTableField(md, fieldName, value) {
   return md;
 }
 
-function fillCheckbox(md, itemText, checked) {
+// Ticks a "[ ] label" checkbox. Callers that omit `checked` mean "tick it";
+// pass false to leave the box alone.
+function fillCheckbox(md, itemText, checked = true) {
   if (!checked) return md;
   // Try both English and translated checkbox labels
   const labels = [itemText];
@@ -110,6 +112,18 @@ function fillCheckbox(md, itemText, checked) {
     md = md.replace(re, `[x]$1`);
   }
   return md;
+}
+
+// Which scan-report boxes the evidence supports. Both need positive
+// evidence from the extractor: counts that were actually read, and a DAST
+// section that reports a finished scan or an explicit N/A. Evidence files
+// written before these fields existed tick neither box.
+function scanEvidenceBoxes(sr) {
+  const f = (sr && sr.findings) || {};
+  return {
+    dastDone: !!sr && (sr.dastStatus === 'completed' || sr.dastStatus === 'not-applicable'),
+    noCriticalOrHigh: !!sr && sr.severityCountsParsed === true && f.critical === 0 && f.high === 0
+  };
 }
 
 function fillJurisdictionCheckbox(md, jurisdictionName) {
@@ -547,7 +561,8 @@ function fillTemplate(templatePath, config, matrix, deadlines) {
     const sr = sastEv.scanReport;
     if (sr.scanDate) md = fillTableField(md, 'Last assessment date', sr.scanDate);
     md = fillCheckbox(md, 'Vulnerability assessment completed');
-    if (sr.overallAssessment === 'PASS') md = fillCheckbox(md, 'Penetration testing completed');
+    // A passing SAST report is not a penetration test, so that box is left
+    // for a person to tick.
   }
 
   // Template 24: SAST/DAST Scan — from sast-dast-evidence extractor
@@ -558,10 +573,8 @@ function fillTemplate(templatePath, config, matrix, deadlines) {
     if (sr.filesScanned) md = fillTableField(md, 'Files scanned', String(sr.filesScanned));
     if (sr.overallAssessment) md = fillTableField(md, 'Overall assessment', sr.overallAssessment);
     md = fillCheckbox(md, 'SAST scan completed');
-    if (sr.dastFindings) {
-      if (/N\/A/i.test(sr.dastFindings)) md = fillCheckbox(md, 'DAST scan completed (or N/A documented)');
-      else md = fillCheckbox(md, 'DAST scan completed (or N/A documented)');
-    }
+    const boxes = scanEvidenceBoxes(sr);
+    md = fillCheckbox(md, 'DAST scan completed (or N/A documented)', boxes.dastDone);
     if (sastEv.cweMapping?.detected) {
       md = fillCheckbox(md, 'CWE inventory documented');
       md = fillCheckbox(md, 'Compliance framework cross-references verified');
@@ -569,9 +582,7 @@ function fillTemplate(templatePath, config, matrix, deadlines) {
     if (sastEv.testSuiteValidation) {
       md = fillCheckbox(md, 'Test suite coverage matrix validated');
       md = fillTableField(md, 'Test suite coverage', sastEv.autoFillFields.testSuiteCoverage);
-      if (sr.findings.critical === 0 && sr.findings.high === 0) {
-        md = fillCheckbox(md, 'No critical or high findings remain open');
-      }
+      md = fillCheckbox(md, 'No critical or high findings remain open', boxes.noCriticalOrHigh);
     }
   }
 
@@ -780,4 +791,5 @@ function main() {
   }
 }
 
-main();
+if (require.main === module) main();
+else module.exports = { fillCheckbox, scanEvidenceBoxes };

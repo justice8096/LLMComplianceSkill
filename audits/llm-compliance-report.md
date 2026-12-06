@@ -1,6 +1,35 @@
 # LLM Compliance & Transparency Report
 ## LLMComplianceSkill — AI Compliance Evidence Collection Kit
 
+## Re-audit 2026-12-06 at 2e80015 (v1.8.1)
+
+**Auditor**: Claude Fable 5.2, following the post-commit-audit skill. The scores are judgments made against the rubric. They are not measurements.
+
+| Dimension | e368913 (2026-10-12) | 2e80015 (2026-12-06) | Why |
+|-----------|----------------------|----------------------|-----|
+| Transparency & Documentation | 90 | 88 | The README names five models and stops at Opus 5.5. Fable 5.2 wrote `sync-directory-plugin.js` and this cycle's fixes. The CHANGELOG keeps addendum guidance for every change. |
+| Risk Classification & Controls | 92 | 92 | Unchanged. |
+| Security Posture | 93 | 93 | Child processes get an allow-listed environment. One new LOW (LOW-07). The break-it pass on `git-sandbox.js` is still owed. |
+| Privacy & Data Governance | 89 | 89 | Unchanged. The directory edition stores nothing and sends nothing. |
+| Human Oversight Design | 95 | 95 | The owner merges every pull request. Codex reviews them. A checkbox that claimed a penetration test from a SAST pass was removed. |
+| Testing & Validation | 92 | 92 | 258 tests, up from 237. New drift and file-type tests for the directory edition. One test is slow enough to time out on a loaded Windows machine. |
+| Supply Chain Security | 86 | 90 | Provenance ran on v1.8.0. `KB-SOURCE` records the knowledge-base commit. Action pins verified against their release tags. |
+| Incident Response | 93 | 93 | Three directory refusals and two review comments were each answered within days, with tests. |
+| Bias Assessment | 66 | 66 | Unchanged. |
+| AI Attribution | 80 | 78 | The README figure is dated 12 Oct 2026. New AI-written files carry the `@ai-generated` line. |
+| **Overall (mean)** | **88** | **88** | 876 points over 10 dimensions is 87.6. |
+
+**Status: GOOD.**
+
+**After the audit (commit 22b5b1a):** the README now names Fable 5.2 and gives the attribution figure for 6 Dec 2026. The scores above were set before that change and are not re-scored.
+
+**To raise the score**
+1. Add Fable 5.2 to the README model list and refresh the attribution figure.
+2. Refresh the LLM registry (SC-10).
+3. Run the independent break-it pass on `git-sandbox.js`.
+
+---
+
 **Report Date**: 2026-10-12
 **Auditor**: Post-Commit Audit Skill (Claude Opus 5.5)
 **Commit**: e368913 (branch fix/extractor-hostile-repo-and-evidence, over main @ 304715e)

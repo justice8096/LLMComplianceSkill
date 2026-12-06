@@ -1,6 +1,27 @@
 # CWE Mapping & Compliance Framework Report
 ## LLMComplianceSkill — AI Compliance Evidence Collection Kit
 
+## Re-map 2026-12-06 at 2e80015 (v1.8.1)
+
+**Auditor**: Claude Fable 5.2, following the post-commit-audit skill. **Inputs**: the 2026-12-06 sections of `sast-dast-scan.md` and `supply-chain-audit.md`.
+
+**Result: PASS. No HIGH or MEDIUM weakness is open.**
+
+| Finding | CWE | Severity | OWASP Top 10 2021 | OWASP LLM Top 10 2025 | NIST SP 800-53 | ISO 27001 | SOC 2 | MITRE ATT&CK |
+|---------|-----|----------|-------------------|-----------------------|----------------|-----------|-------|--------------|
+| LOW-07 link followed during stale-file sweep | CWE-59 Improper Link Resolution Before File Access | LOW | A01 Broken Access Control | none | AC-6, SI-10 | A.8.3 | CC6.1 | T1485 Data Destruction |
+| INFO-16 proxy credentials reach child tools | CWE-522 Insufficiently Protected Credentials | INFO | A07 Identification and Authentication Failures | LLM02 Sensitive Information Disclosure | IA-5, SC-28 | A.5.17 | CC6.1 | T1552 Unsecured Credentials |
+| SC-06 knowledge base not pinned in CI | CWE-829 Inclusion of Functionality from Untrusted Control Sphere | LOW | A08 Software and Data Integrity Failures | LLM03 Supply Chain | SR-3, SA-12 | A.5.19 | CC9.2 | T1195 Supply Chain Compromise |
+| SC-10 stale model registry | CWE-1104 Use of Unmaintained Third Party Components | LOW | A06 Vulnerable and Outdated Components | LLM03 Supply Chain | SR-4 | A.5.21 | CC9.2 | none |
+
+EU AI Act Article 25 (duties along the value chain) and MITRE ATLAS: no finding in this delta maps to a technique. SC-06 and SC-10 bear on value-chain record keeping.
+
+**Closed since the last map**: CWE-829 (SC-14, world-map fix upstream) and the provenance gap (SC-08).
+
+The mappings are my reading of each framework. They are not a certification.
+
+---
+
 **Report Date**: 2026-10-12
 **Auditor**: Post-Commit Audit Skill (Claude Opus 5.5)
 **Commit**: e368913 (branch fix/extractor-hostile-repo-and-evidence; fixes over main @ 304715e)
